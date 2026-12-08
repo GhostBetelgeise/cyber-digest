@@ -4,6 +4,7 @@ from openai import OpenAI
 client = OpenAI(api_key=os.environ["LLM_API_KEY"], base_url=os.environ["LLM_BASE_URL"])
 MODEL = os.environ["LLM_MODEL"]
 USAGE = {"in": 0, "out": 0}
+STATS = {"ok": 0, "empty": 0, "error": 0}
 
 SYSTEM = (
     "Ты аналитик SOC и готовишь ежедневную сводку новостей по кибербезопасности. "
@@ -17,24 +18,41 @@ SYSTEM = (
     "\"cves\": [\"CVE-...\"], \"importance\": 1}"
 )
 
+FALLBACK = {"summary": "не удалось получить резюме", "category": "прочее", "cves": [], "importance": 1}
+
 
 def ask(system, user, max_tokens):
     r = client.chat.completions.create(
         model=MODEL, max_tokens=max_tokens,
         messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
     )
-    USAGE["in"] += r.usage.prompt_tokens
-    USAGE["out"] += r.usage.completion_tokens
-    return r.choices[0].message.content
+    if r.usage:
+        USAGE["in"] += r.usage.prompt_tokens
+        USAGE["out"] += r.usage.completion_tokens
+    choice = r.choices[0]
+    text = choice.message.content or ""
+    if not text:
+        print(f"Пустой ответ, finish_reason={choice.finish_reason}, usage={r.usage}")
+    return text
 
 
 def summarize_article(a):
     user = f"Заголовок: {a['title']}\nИсточник: {a['source']}\nСсылка: {a['link']}\n\nТекст:\n{a['text']}"
-    raw = ask(SYSTEM, user, 300)
     try:
-        data = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
-    except ValueError:
-        data = {"summary": "не удалось разобрать ответ", "category": "прочее", "cves": [], "importance": 1}
+        raw = ask(SYSTEM, user, 1000)
+    except Exception as e:
+        print(f"Ошибка API для '{a['title']}': {e}")
+        STATS["error"] += 1
+        raw = ""
+    data = FALLBACK
+    if "{" in raw and "}" in raw:
+        try:
+            data = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
+            STATS["ok"] += 1
+        except ValueError:
+            STATS["empty"] += 1
+    else:
+        STATS["empty"] += 1
     cves = [c for c in data.get("cves", []) if c in a["text"]]
     return {**a, "summary": data.get("summary", ""), "category": data.get("category", "прочее"),
             "cves": cves, "importance": data.get("importance", 1)}
