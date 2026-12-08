@@ -16,7 +16,7 @@ def main():
     date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     Path(f"digests/{date}.md").write_text(build_digest(rows, date), encoding="utf-8")
     save_seen(seen)
-        print(f"Статей: {len(rows)}, токены вход/выход: {USAGE['in']}/{USAGE['out']}, статистика: {STATS}")
+    print(f"Статей: {len(rows)}, токены вход/выход: {USAGE['in']}/{USAGE['out']}, статистика: {STATS}")
 
 
 if __name__ == "__main__":
