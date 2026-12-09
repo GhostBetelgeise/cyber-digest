@@ -9,6 +9,7 @@ def main():
     articles, seen = fetch_articles()
     if not articles:
         print("Новых статей нет")
+        build_site()
         return
     rows = []
     for a in articles:
