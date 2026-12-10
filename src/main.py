@@ -1,9 +1,9 @@
 """Точка входа: ежедневная сборка дайджеста.
 
 DigestApplication только координирует работу, а сами операции выполняют
-отдельные классы (чтение лент, резюме, таблица уязвимостей, хранение, сайт).
-Все зависимости передаются через конструктор: поэтому приложение легко
-проверить в тестах, подставив заглушки вместо сети и нейросети.
+отдельные классы (чтение лент, резюме, таблица уязвимостей, хранение, сайт,
+публикация в Telegram). Все зависимости передаются через конструктор: поэтому
+приложение легко проверить в тестах, подставив заглушки вместо сети и нейросети.
 
 Принципы надёжности:
   * окно новостей считается от последнего успешного запуска, а не «последние
@@ -13,11 +13,13 @@ DigestApplication только координирует работу, а сам�
   * сбой одного источника (лента, KEV, NVD) не отменяет выпуск, а попадает в
     предупреждения;
   * если нейросеть не сработала ни разу, запуск завершается с ошибкой, чтобы
-    GitHub показал красный значок вместо тихого пустого выпуска.
+    GitHub показал красный значок вместо тихого пустого выпуска;
+  * публикация в Telegram идёт самой последней и не может сломать выпуск.
 """
 from __future__ import annotations
 
 import logging
+import os
 import sys
 from datetime import datetime, timedelta, timezone
 from typing import Callable
@@ -27,11 +29,12 @@ from fetch import FeedFetcher
 from http_client import HttpClient
 from llm import OpenAiChatClient
 from markdown_export import MarkdownExporter
-from models import Digest, DigestItem
+from models import Digest, DigestItem, Vulnerability
 from render_site import SiteBuilder
 from state import StateStore
 from storage import DigestRepository
 from summarize import ArticleSummarizer
+from telegram_publisher import TelegramPublisher
 from vulns import DescriptionTranslator, KevClient, NvdClient, VulnerabilityCollector
 
 log = logging.getLogger("cyber-digest")
@@ -48,6 +51,8 @@ class DigestApplication:
         repository: DigestRepository,
         markdown: MarkdownExporter,
         site: SiteBuilder,
+        publisher: TelegramPublisher | None = None,
+        post_full_day: bool = False,
         clock: Callable[[], datetime] = lambda: datetime.now(timezone.utc),
     ) -> None:
         self._s = settings
@@ -58,6 +63,8 @@ class DigestApplication:
         self._repo = repository
         self._markdown = markdown
         self._site = site
+        self._publisher = publisher          # None: публикация в Telegram выключена
+        self._post_full_day = post_full_day  # True: отправить весь сегодняшний выпуск (для проверки)
         self._clock = clock
 
     def run(self) -> int:
@@ -97,10 +104,12 @@ class DigestApplication:
         warnings += collected.warnings
 
         # 4. Сохраняем выпуск (если за день уже был выпуск, объединяем).
+        existing = self._repo.load(day)
+        known_cves = {v.cve_id for v in existing.vulnerabilities} if existing is not None else set()
+        new_vulns = [v for v in collected.vulnerabilities if v.cve_id not in known_cves]  # для поста в Telegram
         if items or collected.vulnerabilities:
             digest = Digest(date=day, items=items, vulnerabilities=collected.vulnerabilities,
                             warnings=warnings, generated_at=started.isoformat(timespec="seconds"))
-            existing = self._repo.load(day)
             if existing is not None:
                 digest = existing.merge(digest)
             self._repo.save(digest)
@@ -118,7 +127,22 @@ class DigestApplication:
 
         # 6. Пересобираем сайт и ленту для бегущей строки.
         self._site.build()
+
+        # 7. Публикуем в Telegram. Последним шагом: что бы ни случилось, выпуск уже сохранён.
+        self._publish(day, items, new_vulns)
         return 0
+
+    def _publish(self, day: str, new_items: list[DigestItem], new_vulns: list[Vulnerability]) -> None:
+        """Отправляет в канал новое за этот запуск (или весь сегодняшний выпуск в режиме проверки)."""
+        if self._publisher is None:
+            return
+        if self._post_full_day:
+            digest = self._repo.load(day)
+            if digest is None:
+                log.info("Telegram: за %s выпуска ещё нет", day)
+                return
+            new_items, new_vulns = digest.items, digest.vulnerabilities
+        self._publisher.publish(day, new_items, new_vulns)
 
     def _recently_listed(self, today: str) -> frozenset[str]:
         """CVE из выпусков за последние дни (кроме сегодняшнего), чтобы не повторять их как новые."""
@@ -150,6 +174,8 @@ def build_default() -> DigestApplication:
         DescriptionTranslator(chat),
         settings.max_vulnerabilities,
     )
+    # Сайт выпусков лежит в подпапке сайта-портфолио: https://ghostbetelgeise.github.io/cyber-digest/
+    site_url = settings.portfolio_url.rstrip("/") + "/cyber-digest/"
     return DigestApplication(
         settings=settings,
         state=StateStore(settings.state_file, settings.legacy_seen_file),
@@ -159,6 +185,8 @@ def build_default() -> DigestApplication:
         repository=repository,
         markdown=MarkdownExporter(),
         site=SiteBuilder(settings, repository),
+        publisher=TelegramPublisher.from_env(site_url),
+        post_full_day=os.environ.get("TELEGRAM_POST_FULL_DAY", "").lower() == "true",
     )
 
 

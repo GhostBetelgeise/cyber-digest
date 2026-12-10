@@ -6,6 +6,11 @@ on:
     # и запуски по расписанию там чаще задерживаются или пропускаются.
     - cron: "17 5 * * *"
   workflow_dispatch:   # ручной запуск кнопкой «Run workflow»
+    inputs:
+      post_full_day:
+        description: "Отправить в Telegram весь сегодняшний выпуск (для проверки), а не только новое"
+        type: boolean
+        default: false
 
 permissions:
   contents: write      # нужно, чтобы бот мог сохранить выпуск в репозиторий
@@ -36,6 +41,11 @@ jobs:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           # Необязательно: бесплатный ключ NVD ускоряет запросы. Без него код просто работает медленнее.
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          # Публикация в Telegram-канал. Без этих секретов она просто выключена.
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # "true" только при ручном запуске с галочкой: отправить весь сегодняшний выпуск, а не только новое.
+          TELEGRAM_POST_FULL_DAY: ${{ inputs.post_full_day }}
         run: python src/main.py
 
       - name: Commit
