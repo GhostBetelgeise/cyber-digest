@@ -7,6 +7,8 @@
   * в канал уходит краткая сводка (главные новости и самые опасные уязвимости)
     со ссылкой на полный выпуск на сайте: таблица уязвимостей в мессенджере
     читается плохо;
+  * ссылки на оригиналы сохраняются: заголовок новости ведёт на статью, а номер
+    CVE на бюллетень вендора (если его нет, то на страницу NVD);
   * публикуется только то, что добавил текущий запуск, поэтому повторный запуск
     в тот же день не дублирует старые новости;
   * сбой Telegram никогда не ломает выпуск: к этому моменту сайт и файлы уже
@@ -18,16 +20,20 @@ from __future__ import annotations
 import html
 import logging
 import os
-import re
 import time
 from typing import TYPE_CHECKING, Callable, Sequence
+from urllib.parse import urlparse
 
 import requests
+
+from textutils import clean_summary, split_first_sentence
 
 if TYPE_CHECKING:  # нужно только для подсказок типов
     from models import DigestItem, Vulnerability
 
 log = logging.getLogger(__name__)
+
+NVD_URL = "https://nvd.nist.gov/vuln/detail/{cve}"
 
 # Функция отправки: (адрес, тело запроса) -> ответ Telegram в виде словаря.
 # В тестах вместо неё подставляется заглушка, поэтому сеть не нужна.
@@ -46,6 +52,14 @@ def _requests_post(url: str, payload: dict) -> dict:
     except ValueError:
         return {"ok": False, "error_code": response.status_code,
                 "description": f"HTTP {response.status_code}"}
+
+
+def _vuln_url(vuln: "Vulnerability") -> str:
+    """Ссылка для CVE: бюллетень вендора, а если его нет, страница NVD. Только http(s)."""
+    for url in vuln.advisory_urls:
+        if urlparse(url).scheme in ("http", "https"):
+            return url
+    return NVD_URL.format(cve=vuln.cve_id)
 
 
 class TelegramPublisher:
@@ -127,7 +141,7 @@ class TelegramPublisher:
         title = html.escape(item.title, quote=False)
         link = html.escape(item.link, quote=True)
         text = f'• <a href="{link}">{title}</a>'
-        summary = self._short(item.summary, self.SUMMARY_LIMIT)
+        summary = split_first_sentence(clean_summary(item.summary), self.SUMMARY_LIMIT)[0]
         return f"{text}\n{html.escape(summary, quote=False)}" if summary else text
 
     @staticmethod
@@ -138,7 +152,9 @@ class TelegramPublisher:
         parts = [level, vuln.product_display]
         if vuln.exploited:
             parts.append("эксплуатируется")
-        return f"• <b>{html.escape(vuln.cve_id, quote=False)}</b> — " + html.escape(", ".join(parts), quote=False)
+        url = html.escape(_vuln_url(vuln), quote=True)
+        return (f'• <a href="{url}"><b>{html.escape(vuln.cve_id, quote=False)}</b></a> — '
+                + html.escape(", ".join(parts), quote=False))
 
     def _footer(self, day: str, extra_news: int, extra_vulns: int) -> str:
         """Ссылка на полный выпуск; если часть материалов не поместилась в пост, говорит, сколько их осталось."""
@@ -151,14 +167,6 @@ class TelegramPublisher:
         return f"Ещё на сайте: {', '.join(more)}.\n{text}" if more else text
 
     # --------------------------------------------------------------- вспомогательное
-
-    @staticmethod
-    def _short(text: str, limit: int) -> str:
-        """Первое предложение текста, обрезанное до limit символов."""
-        text = " ".join((text or "").split())
-        match = re.match(r"(.+?[.!?])(\s|$)", text)
-        first = match.group(1) if match else text
-        return first if len(first) <= limit else first[: limit - 1].rstrip() + "…"
 
     def _pack(self, blocks: list[str]) -> list[str]:
         """Складывает блоки в сообщения не длиннее лимита."""
