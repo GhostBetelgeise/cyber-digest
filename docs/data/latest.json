@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T10:32:10+00:00",
+ "generated_at": "2026-12-10T11:27:11+00:00",
  "items": [
   {
    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
@@ -65,6 +65,16 @@
   {
    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "category": "прочее",
+   "importance": 2,
+   "tags": [
+    "прочее"
+   ]
+  },
+  {
+   "title": "Microsoft fixes printing issues triggered by security updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
    "source": "BleepingComputer",
    "category": "прочее",
    "importance": 2,

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T10:32:10+00:00",
+  "generated_at": "2026-12-10T11:27:11+00:00",
   "warnings": [],
   "items": [
     {
@@ -75,6 +75,16 @@
       "importance": 5,
       "cves": [],
       "published": "2026-12-10T09:44:22+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "summary": "Microsoft исправила известную проблему, из-за которой после установки обновлений безопасности Windows за ноябрь 2026 года не печатались документы со сложным форматированием. Сообщение опубликовано BleepingComputer. Текст статьи неполный, поэтому другие детали неизвестны.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-10T10:52:26+00:00"
     }
   ],
   "vulnerabilities": [

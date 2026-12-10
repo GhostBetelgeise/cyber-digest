@@ -10,11 +10,20 @@ h1{margin:0;font-size:28px}
 h2{margin-top:36px;padding-bottom:6px;border-bottom:1px solid #30363d;color:#58a6ff}
 h3{margin-top:24px;text-transform:capitalize;color:#c9d1d9}
 ul{padding-left:20px}li{margin:14px 0}
-ul.lead li{margin:6px 0}
+ul.lead{max-width:75ch}ul.lead li{margin:6px 0}
 a{color:#58a6ff;text-decoration:none}a:hover{text-decoration:underline}
 nav a{margin-right:16px}
 .archive{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 28px}
 .archive a{padding:4px 10px;border:1px solid #30363d;border-radius:6px;font-size:14px}
+.readtime{margin:0 0 4px;color:#8b949e;font-size:14px}
+ul.news{list-style:none;padding:0;max-width:75ch}
+ul.news li{margin:12px 0;padding:4px 0 4px 14px;border-left:3px solid #30363d}
+li.imp-5{border-left-color:#ff7b72aa}li.imp-4{border-left-color:#ffa657aa}li.imp-3{border-left-color:#58a6ffaa}
+.cat{margin-left:8px;padding:0 8px;border:1px solid #30363d;border-radius:999px;color:#8b949e;font-size:12px}
+.src{display:block;margin-top:2px;color:#8b949e;font-size:13px}
+details.more,details.fold{margin-top:4px}
+details.more>summary,details.fold>summary{cursor:pointer;color:#58a6ff;font-size:14px}
+details.fold{margin:16px 0}
 .table-wrap{overflow-x:auto;border:1px solid #30363d;border-radius:8px}
 table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
 th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #21262d}
@@ -24,6 +33,8 @@ tr:last-child td{border-bottom:0}
 .sev-critical{color:#ff7b72}.sev-high{color:#ffa657}.sev-medium{color:#e3b341}
 .sev-low{color:#56d364}.sev-none,.sev-unknown{color:#8b949e}
 .tag{display:inline-block;margin-top:4px;padding:1px 8px;border:1px solid #f8514966;border-radius:999px;color:#ff7b72;font-size:12px}
+.due{display:inline-block;margin:0 6px 4px 0;padding:1px 8px;border:1px solid #30363d;border-radius:999px;color:#8b949e;font-size:12px}
+.due-urgent{border-color:#f8514966;color:#ff7b72}
 .warn{margin:16px 0;padding:10px 14px;border-left:3px solid #d29922;background:#d2992214;color:#e3b341;font-size:14px}
 footer{margin-top:48px;color:#8b949e;font-size:14px}
 </style></head>
