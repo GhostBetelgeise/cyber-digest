@@ -11,6 +11,7 @@
 """
 from __future__ import annotations
 
+import html
 import logging
 import re
 import time
@@ -29,6 +30,10 @@ _URL_RE = re.compile(r"https?://[^\s;,]+")
 # Эти адреса есть почти в каждой записи KEV и не являются бюллетенем вендора.
 _GENERIC_HOSTS = ("cisa.gov", "nvd.nist.gov")
 _PATCH_TAGS = {"Patch", "Vendor Advisory", "Mitigation"}
+_SENTENCE_END_RE = re.compile(r"(?<=[.!?])\s+")
+_CYRILLIC_RE = re.compile(r"[а-яё]", re.IGNORECASE)
+# Некоторые вендоры (например, Cisco) пишут в описании свой уровень опасности, отличный от оценки CVSS.
+_VENDOR_RATING_RE = re.compile(r"Security Impact Rating \(SIR\) of (Critical|High|Medium|Low)", re.IGNORECASE)
 
 
 def extract_cve_ids(*texts: str) -> list[str]:
@@ -37,6 +42,28 @@ def extract_cve_ids(*texts: str) -> list[str]:
     for text in texts:
         found += [m.upper() for m in CVE_RE.findall(text or "")]
     return unique_preserving_order(found)
+
+
+def clean_description(text: str) -> str:
+    """Убирает HTML-сущности (например, &nbsp;), переводы строк и лишние пробелы."""
+    return " ".join(html.unescape(text or "").replace("\xa0", " ").split())
+
+
+def shorten_description(text: str, max_chars: int = 600) -> str:
+    """Оставляет первые предложения описания, пока они помещаются в лимит.
+
+    Длинные описания (у Cisco до двух тысяч символов) нейросеть переводила плохо,
+    а для таблицы хватает сути в нескольких предложениях.
+    """
+    text = clean_description(text)
+    if len(text) <= max_chars:
+        return text
+    result = ""
+    for sentence in _SENTENCE_END_RE.split(text):
+        if result and len(result) + len(sentence) + 1 > max_chars:
+            break
+        result = f"{result} {sentence}".strip()
+    return result[:max_chars] if len(result) > max_chars else result
 
 
 # ---------------------------------------------------------------- CISA KEV
@@ -162,19 +189,25 @@ class DescriptionTranslator:
         "Не добавляй ничего, чего нет в исходном тексте. Названия продуктов, версии, "
         "номера CVE и технические термины оставляй как есть. Верни только текст перевода."
     )
+    MAX_TOKENS = 600   # с запасом: некоторые модели тратят часть лимита на «размышления»
 
     def __init__(self, chat: ChatClient | None) -> None:
         self._chat = chat
 
     def translate(self, text: str) -> str:
-        if not self._chat or not text:
-            return text
+        """Переводит начало описания. Если ответ пуст или не по-русски, возвращает очищенный оригинал."""
+        short = shorten_description(text)
+        if not self._chat or not short:
+            return short
         try:
-            result = self._chat.complete(self.SYSTEM, text[:1500], 300).strip()
+            result = self._chat.complete(self.SYSTEM, short, self.MAX_TOKENS).strip()
         except Exception as exc:  # noqa: BLE001
             log.warning("Перевод не удался: %s", exc)
-            return text
-        return result or text
+            return short
+        if not result or not _CYRILLIC_RE.search(result):
+            log.warning("Перевод пустой или не на русском, показываю оригинал")
+            return short
+        return result
 
 
 # ---------------------------------------------------------------- Сборщик
@@ -238,6 +271,10 @@ class VulnerabilityCollector:
                news_summary: str) -> Vulnerability:
         english = (nvd.description if nvd else "") or (kev.description if kev else "")
         description = self._translator.translate(english) if english else news_summary
+        if nvd is not None and nvd.cvss_score is not None:
+            note = self._vendor_severity_note(english, nvd.severity)
+            if note:
+                description = f"{description} {note}".strip()
         urls = unique_preserving_order(
             (kev.advisory_urls if kev else []) + (nvd.patch_urls if nvd else []))[:3]
         return Vulnerability(
@@ -251,6 +288,18 @@ class VulnerabilityCollector:
             due_date=(kev.due_date or None) if kev else None,
             remediation=self._remediation(kev, urls), advisory_urls=urls,
         )
+
+    @staticmethod
+    def _vendor_severity_note(english: str, nvd_severity: Severity) -> str:
+        """Пометка, если вендор оценивает опасность выше, чем балл CVSS в NVD (как у Cisco)."""
+        match = _VENDOR_RATING_RE.search(clean_description(english))
+        if not match:
+            return ""
+        vendor_level = Severity.parse(match.group(1))
+        if vendor_level.rank <= nvd_severity.rank:
+            return ""
+        return (f"Примечание: производитель оценивает опасность как «{vendor_level.label.lower()}» "
+                "(оценка CVSS в NVD ниже).")
 
     @staticmethod
     def _remediation(kev: KevEntry | None, urls: list[str]) -> str:
