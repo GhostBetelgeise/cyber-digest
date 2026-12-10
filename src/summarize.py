@@ -1,72 +1,110 @@
-import json, os
-from openai import OpenAI
+"""Краткие резюме новостей.
 
-client = OpenAI(api_key=os.environ["LLM_API_KEY"], base_url=os.environ["LLM_BASE_URL"])
-MODEL = os.environ["LLM_MODEL"]
-USAGE = {"in": 0, "out": 0}
-STATS = {"ok": 0, "empty": 0, "error": 0}
+ArticleSummarizer просит нейросеть пересказать статью и строго проверяет
+ответ: категория должна быть из разрешённого списка, важность от 1 до 5, а
+CVE-номера принимаются только если они действительно есть в тексте статьи.
+"""
+from __future__ import annotations
 
-SYSTEM = (
-    "Ты аналитик SOC и готовишь ежедневную сводку новостей по кибербезопасности. "
-    "Тебе дают заголовок и текст одной статьи.\n"
-    "Правила:\n"
-    "1. Используй только факты из текста. Не добавляй цифры, названия, CVE, IP-адреса и хэши, которых в тексте нет.\n"
-    "2. Если данных не хватает, напиши \"в тексте не указано\".\n"
-    "3. Ответ верни строго в JSON без пояснений.\n"
-    "Формат: {\"summary\": \"2-3 предложения по-русски\", "
-    "\"category\": \"уязвимости | утечки | вредоносное ПО | APT | регуляторика | прочее\", "
-    "\"cves\": [\"CVE-...\"], \"importance\": 1}"
-)
+import json
+import logging
+import re
+from dataclasses import dataclass
 
-FALLBACK = {"summary": "не удалось получить резюме", "category": "прочее", "cves": [], "importance": 1}
+from llm import ChatClient
+from models import CATEGORY_ORDER, DEFAULT_CATEGORY, Article, DigestItem
+
+log = logging.getLogger(__name__)
+
+CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.IGNORECASE)
 
 
-def ask(system, user, max_tokens):
-    r = client.chat.completions.create(
-        model=MODEL, max_tokens=max_tokens,
-        messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+@dataclass
+class SummaryStats:
+    ok: int = 0
+    failed: int = 0
+
+
+class ArticleSummarizer:
+    SYSTEM = (
+        "Ты аналитик SOC и готовишь ежедневную сводку новостей по кибербезопасности. "
+        "Тебе дают заголовок и текст одной статьи.\n"
+        "Правила:\n"
+        "1. Используй только факты из текста. Не добавляй цифры, названия, CVE, IP-адреса и хэши, которых в тексте нет.\n"
+        "2. Пиши только то, что известно. Не перечисляй отсутствующие детали и не пиши «в тексте не указано».\n"
+        "3. Ответ верни строго в JSON без пояснений.\n"
+        "Формат: {\"summary\": \"2-3 предложения по-русски\", "
+        "\"category\": \"" + " | ".join(CATEGORY_ORDER) + "\", "
+        "\"cves\": [\"CVE-...\"], \"importance\": 3}\n"
+        "importance: целое число от 1 до 5. 5 значит критично и уже эксплуатируется, "
+        "3 значит заметное событие, 1 значит мелочь."
     )
-    if r.usage:
-        USAGE["in"] += r.usage.prompt_tokens
-        USAGE["out"] += r.usage.completion_tokens
-    choice = r.choices[0]
-    text = choice.message.content or ""
-    if not text:
-        print(f"Пустой ответ, finish_reason={choice.finish_reason}, usage={r.usage}")
-    return text
 
+    def __init__(self, chat: ChatClient, max_tokens: int = 1000) -> None:
+        self._chat = chat
+        self._max_tokens = max_tokens
+        self.stats = SummaryStats()
 
-def summarize_article(a):
-    user = f"Заголовок: {a['title']}\nИсточник: {a['source']}\nСсылка: {a['link']}\n\nТекст:\n{a['text']}"
-    try:
-        raw = ask(SYSTEM, user, 1000)
-    except Exception as e:
-        print(f"Ошибка API для '{a['title']}': {e}")
-        STATS["error"] += 1
-        raw = ""
-    data = FALLBACK
-    if "{" in raw and "}" in raw:
+    def summarize(self, article: Article) -> DigestItem | None:
+        """Возвращает новость с резюме или None, если нейросеть не справилась (статью повторим завтра)."""
+        user = (f"Заголовок: {article.title}\nИсточник: {article.source}\n"
+                f"Ссылка: {article.link}\n\nТекст:\n{article.text}")
+        try:
+            raw = self._chat.complete(self.SYSTEM, user, self._max_tokens)
+        except Exception as exc:  # noqa: BLE001 - любая ошибка API = статья не обработана
+            log.error("Ошибка нейросети для «%s»: %s", article.title, exc)
+            self.stats.failed += 1
+            return None
+
+        data = self.parse_json(raw)
+        summary = str(data.get("summary", "")).strip() if data else ""
+        if not summary:
+            self.stats.failed += 1
+            return None
+
+        self.stats.ok += 1
+        return DigestItem(
+            source=article.source, title=article.title, link=article.link,
+            summary=summary, category=self.normalize_category(data.get("category")),
+            importance=self.normalize_importance(data.get("importance")),
+            cves=self.validated_cves(data.get("cves"), article),
+            published=article.published.isoformat() if article.published else None,
+        )
+
+    @staticmethod
+    def parse_json(raw: str) -> dict | None:
+        """Достаёт JSON-объект из ответа, даже если вокруг него есть лишний текст."""
+        if "{" not in raw or "}" not in raw:
+            return None
         try:
             data = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
-            STATS["ok"] += 1
         except ValueError:
-            STATS["empty"] += 1
-    else:
-        STATS["empty"] += 1
-    cves = [c for c in data.get("cves", []) if c in a["text"]]
-    return {**a, "summary": data.get("summary", ""), "category": data.get("category", "прочее"),
-            "cves": cves, "importance": data.get("importance", 1)}
+            return None
+        return data if isinstance(data, dict) else None
 
+    @staticmethod
+    def normalize_category(value) -> str:
+        text = str(value or "").strip().lower()
+        for category in CATEGORY_ORDER:
+            if text == category.lower():
+                return category
+        return DEFAULT_CATEGORY
 
-def build_digest(rows, date):
-    by_cat = {}
-    for r in rows:
-        by_cat.setdefault(r["category"], []).append(r)
-    lines = [f"# Киберновости за {date}", ""]
-    for cat, items in by_cat.items():
-        lines += [f"## {cat}", ""]
-        for r in sorted(items, key=lambda x: -int(x["importance"] or 1)):
-            cve = f" ({', '.join(r['cves'])})" if r["cves"] else ""
-            lines.append(f"- **{r['title']}**{cve}: {r['summary']} [{r['source']}]({r['link']})")
-        lines.append("")
-    return "\n".join(lines)
+    @staticmethod
+    def normalize_importance(value) -> int:
+        try:
+            return max(1, min(5, int(value)))
+        except (TypeError, ValueError):
+            return 1
+
+    @staticmethod
+    def validated_cves(value, article: Article) -> list[str]:
+        """Оставляет только те CVE, которые реально встречаются в заголовке или тексте статьи."""
+        haystack = f"{article.title} {article.text}".upper()
+        found = []
+        for raw in value if isinstance(value, list) else []:
+            match = CVE_RE.fullmatch(str(raw).strip())
+            cve = match.group(0).upper() if match else None
+            if cve and cve in haystack and cve not in found:
+                found.append(cve)
+        return found
