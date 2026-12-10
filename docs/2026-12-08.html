@@ -4,15 +4,27 @@
 <title>Cyber Digest 2026-12-08</title><style>
 :root{color-scheme:dark}
 body{margin:0;background:#0d1117;color:#e6edf3;font:16px/1.6 system-ui,sans-serif}
-main{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+main{max-width:980px;margin:0 auto;padding:32px 20px 80px}
 header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:24px}
 h1{margin:0;font-size:28px}
-h2{margin-top:36px;padding-bottom:6px;border-bottom:1px solid #30363d;text-transform:capitalize;color:#58a6ff}
+h2{margin-top:36px;padding-bottom:6px;border-bottom:1px solid #30363d;color:#58a6ff}
+h3{margin-top:24px;text-transform:capitalize;color:#c9d1d9}
 ul{padding-left:20px}li{margin:14px 0}
+ul.lead li{margin:6px 0}
 a{color:#58a6ff;text-decoration:none}a:hover{text-decoration:underline}
 nav a{margin-right:16px}
 .archive{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 28px}
 .archive a{padding:4px 10px;border:1px solid #30363d;border-radius:6px;font-size:14px}
+.table-wrap{overflow-x:auto;border:1px solid #30363d;border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #21262d}
+th{background:#161b22;color:#8b949e;font-weight:600}
+tr:last-child td{border-bottom:0}
+.sev{font-weight:600}
+.sev-critical{color:#ff7b72}.sev-high{color:#ffa657}.sev-medium{color:#e3b341}
+.sev-low{color:#56d364}.sev-none,.sev-unknown{color:#8b949e}
+.tag{display:inline-block;margin-top:4px;padding:1px 8px;border:1px solid #f8514966;border-radius:999px;color:#ff7b72;font-size:12px}
+.warn{margin:16px 0;padding:10px 14px;border-left:3px solid #d29922;background:#d2992214;color:#e3b341;font-size:14px}
 footer{margin-top:48px;color:#8b949e;font-size:14px}
 </style></head>
 <body><main>
@@ -54,5 +66,5 @@ footer{margin-top:48px;color:#8b949e;font-size:14px}
 <li><strong>Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec</strong>: Google представила превью следующей версии Android 18 (по заголовку, бета-версия 1). Ключевое нововведение — защита от атак NFC-ретрансляции, с помощью которых данные живых карт перехватываются и в реальном времени передаются киберпреступникам. Также в релизе упоминается кодек PNG на Rust в библиотеке двумерной графики Skia. <a href="https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html">The Hacker News</a></li>
 <li><strong>WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved</strong>: WhatsApp (принадлежит Meta) начала развертывание Scam Alert, необязательной функции, которая предупреждает пользователя о сообщениях от незнакомцев, вероятно являющихся мошенническими. При срабатывании чат приостанавливается, и пользователь получает дополнительную информацию, например, откуда ему пишут и какие общие группы есть у него с отправителем. Заголовок указывает, что детекция работает на устройстве с сохранением сквозного шифрования, но подробности реализации в тексте не указаны, так как фрагмент обрывается. <a href="https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html">The Hacker News</a></li>
 </ul>
-<footer>Ежедневная сводка новостей ИБ. Резюме сделаны LLM по тексту статей и могут содержать неточности.</footer>
+<footer>Ежедневная сводка новостей ИБ. Данные об уязвимостях: CISA KEV и NVD. Резюме и переводы сделаны нейросетью и могут содержать неточности.</footer>
 </main></body></html>

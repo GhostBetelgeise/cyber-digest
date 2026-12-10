@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T09:07:04+00:00",
+ "items": [
+  {
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "BleepingComputer",
+   "category": "прочее",
+   "importance": 4,
+   "tags": [
+    "прочее"
+   ]
+  },
+  {
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "category": "прочее",
+   "importance": 2,
+   "tags": [
+    "прочее"
+   ]
+  }
+ ]
+}

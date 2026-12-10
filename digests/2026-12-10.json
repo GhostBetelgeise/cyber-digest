@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:07:04+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "summary": "Microsoft подтвердила, что декабрьское обновление безопасности Windows 11 KB5135566 вызывает проблемы с Bluetooth, из-за которых пользователи не могут совершать звонки через гарнитуры и другие hands-free устройства. Текст статьи обрывается, поэтому подробности и способы решения в сводке не приводятся.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-10T08:40:20+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "summary": "Комиссия по трудоустройству Техаса (TWC) подтвердила киберинцидент, из-за которого портал пособий по безработице был недоступен несколько дней, после сообщений о взломанных аккаунтах заявителей. Министерство труда США открыло уголовное расследование, а атаки затронули системы пособий по безработице как минимум в 17 штатах. В заголовке также указано, что киберинцидент подтвердил штат Мэриленд.",
+      "category": "прочее",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-10T08:01:11+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "summary": "Злоумышленники начали эксплуатировать критическую уязвимость в ASP.NET, получившую название NemesIIS, в массовых атаках. Атаки начались через несколько часов после того, как Microsoft выпустила патчи во вторник.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-10T07:35:31+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "summary": "В модуле HTTP/2 веб-сервера Apache HTTP Server обнаружена критичная уязвимость, которая позволяет удалённому злоумышленнику повредить память сервера, аварийно завершить один из его дочерних процессов и потенциально выполнить удалённый код. Под угрозой только серверы, на которых включён HTTP/2 и которые выполняют обратный DNS-поиск адресов клиентов. Исправление выпущено в версии 2.4.72.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-10T07:27:01+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "summary": "Киберпреступники пытались эксплуатировать уязвимость в Ivanti IT Service Management (ITSM) для выполнения произвольного кода. По телеметрии компании Previdian, попытка была зафиксирована через глобальную сеть honeypot и выглядела как специально сформированный HTTP POST-запрос с JSON-содержимым на основе .NET. Атаки начались через день после выпуска патча для уязвимости типа RCE с CVSS 10.0.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-10T06:41:22+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "summary": "F5 сообщила, что две уязвимости, затрагивающие F5 BIG-IP Access Policy Manager (APM), AI Guardrails и AI Red Team, уже активно эксплуатируются. Первая уязвимость, CVE-2026-144435 (CVSS v3: 6.5, CVSS v4: 8.5), затрагивает веб-интерфейс F5 AI Guardrails и AI Red Team. Согласно заголовку, одна из уязвимостей является критической RCE в BIG-IP.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-144435"
+      ],
+      "published": "2026-12-10T06:25:53+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "description": "Неправильный контроль генерации кода («code injection») в .NET Framework позволяет неавторизованному злоумышленнику выполнять код по сети.",
+      "severity": "critical",
+      "cvss_score": 9.8,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-12.",
+      "advisory_urls": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "description": "Когда модуль BIG-IP APM подключён и настроен профиль Virtual Desktop Infrastructure (VDI), неописанные запросы могут привести к удалённому выполнению кода (RCE). Неаутентифицированный удалённый злоумышленник может заставить Traffic Management Microkernel (TMM) выполнить произвольный код, передаваемый злоумышленником; при этом уязвимость затрагивает только плоскость данных, а плоскость управления не подвержена воздействию.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-12.",
+      "advisory_urls": [
+        "https://my.f5.com/manage/s/article/K000163963"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "description": "Когда для параметра CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL задано нестандартное значение True, аутентифицированный злоумышленник с высокоуровневыми административными правами в веб-интерфейсе AI Guardrails and Red Team может отправлять HTTP-запросы к сервисам в локальной сети. Известно, что эта уязвимость уже эксплуатировалась.",
+      "severity": "high",
+      "cvss_score": 8.5,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-23.",
+      "advisory_urls": [
+        "https://my.f5.com/manage/s/article/K000163962"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "description": "В ядре Linux исправлена уязвимость в подсистеме BPF: освобождение cBPF-программы reuseport (sk_reuseport_prog_free) выполнялось без ожидания завершения RCU-читателей, что при замене программы во время отправки UDP-пакета приводило к ошибкам доступа к памяти (например, KASAN: vmalloc-out-of-bounds в reuseport_select_sock). Исправление откладывает освобождение cBPF-программы reuseport до окончания одного RCU grace period.",
+      "severity": "high",
+      "cvss_score": 7.8,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-12.",
+      "advisory_urls": [
+        "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system.\r\nNote: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined,&nbsp;could result in an attacker elevating privileges to root. The fixed software that is mentioned in this advisory blocks the whole attack chain.",
+      "severity": "medium",
+      "cvss_score": 6.5,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-12.",
+      "advisory_urls": [
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "description": "Неполная проверка внешних URL в рекламных ответах (ad-reply) в WhatsApp для Android и WhatsApp Business для Android версий до 2.26.17.4 могла привести к раскрытию IP-адреса устройства цели злоумышленнику: при отображении в переписке специально сформированного сообщения «Click to WhatsApp» злоумышленник мог отправить медиафайл с URL, контролируемого им. Эта уязвимость могла использоваться в сочетании с определёнными спам-сообщениями.",
+      "severity": "low",
+      "cvss_score": 3.5,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-23.",
+      "advisory_urls": [
+        "https://www.whatsapp.com/security/advisories/2026",
+        "https://www.facebook.com/security/advisories/cve-2026-23871"
+      ]
+    }
+  ]
+}
