@@ -1,26 +1,175 @@
-from datetime import datetime, timezone
-from pathlib import Path
-from fetch import fetch_articles, save_seen
-from summarize import summarize_article, build_digest, USAGE, STATS
-from render_site import build_site
+"""Точка входа: ежедневная сборка дайджеста.
+
+DigestApplication только координирует работу, а сами операции выполняют
+отдельные классы (чтение лент, резюме, таблица уязвимостей, хранение, сайт).
+Все зависимости передаются через конструктор: поэтому приложение легко
+проверить в тестах, подставив заглушки вместо сети и нейросети.
+
+Принципы надёжности:
+  * окно новостей считается от последнего успешного запуска, а не «последние
+    24 часа»: пропущенный или задержанный запуск ничего не теряет;
+  * статья считается прочитанной только после успешного резюме, иначе завтра
+    попробуем снова;
+  * сбой одного источника (лента, KEV, NVD) не отменяет выпуск, а попадает в
+    предупреждения;
+  * если нейросеть не сработала ни разу, запуск завершается с ошибкой, чтобы
+    GitHub показал красный значок вместо тихого пустого выпуска.
+"""
+from __future__ import annotations
+
+import logging
+import sys
+from datetime import datetime, timedelta, timezone
+from typing import Callable
+
+from config import Settings
+from fetch import FeedFetcher
+from http_client import HttpClient
+from llm import OpenAiChatClient
+from markdown_export import MarkdownExporter
+from models import Digest, DigestItem
+from render_site import SiteBuilder
+from state import StateStore
+from storage import DigestRepository
+from summarize import ArticleSummarizer
+from vulns import DescriptionTranslator, KevClient, NvdClient, VulnerabilityCollector
+
+log = logging.getLogger("cyber-digest")
 
 
-def main():
-    articles, seen = fetch_articles()
-    if not articles:
-        print("Новых статей нет")
-        build_site()
-        return
-    rows = []
-    for a in articles:
-        rows.append(summarize_article(a))
-        seen.add(a["link"])
-    date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    Path(f"digests/{date}.md").write_text(build_digest(rows, date), encoding="utf-8")
-    save_seen(seen)
-    build_site()
-    print(f"Статей: {len(rows)}, токены вход/выход: {USAGE['in']}/{USAGE['out']}, статистика: {STATS}")
+class DigestApplication:
+    def __init__(
+        self,
+        settings: Settings,
+        state: StateStore,
+        fetcher: FeedFetcher,
+        summarizer: ArticleSummarizer,
+        collector: VulnerabilityCollector,
+        repository: DigestRepository,
+        markdown: MarkdownExporter,
+        site: SiteBuilder,
+        clock: Callable[[], datetime] = lambda: datetime.now(timezone.utc),
+    ) -> None:
+        self._s = settings
+        self._state = state
+        self._fetcher = fetcher
+        self._summarizer = summarizer
+        self._collector = collector
+        self._repo = repository
+        self._markdown = markdown
+        self._site = site
+        self._clock = clock
+
+    def run(self) -> int:
+        """Выполняет один запуск. Возвращает код завершения: 0 - успех, 1 - сбой."""
+        started = self._clock()
+        day = started.strftime("%Y-%m-%d")
+        self._state.load(day)
+        since = self._window_start(started)
+        log.info("Окно новостей: с %s", since.isoformat(timespec="minutes"))
+
+        # 1. Читаем ленты.
+        fetched = self._fetcher.fetch(since, self._state.is_seen)
+        warnings = [f"Источник недоступен: {name}." for name in fetched.failed_sources]
+
+        # 2. Делаем резюме. Статьи без резюме не считаем прочитанными.
+        items: list[DigestItem] = []
+        failed = 0
+        for article in fetched.articles:
+            item = self._summarizer.summarize(article)
+            if item is None:
+                failed += 1
+                continue
+            items.append(item)
+            self._state.mark_seen(article.link, day)
+        if fetched.articles and not items:
+            log.error("Нейросеть не обработала ни одной статьи из %d", len(fetched.articles))
+            return 1
+        if failed:
+            warnings.append(f"Не удалось обработать статей: {failed}. Они будут взяты при следующем запуске.")
+
+        # 3. Таблица уязвимостей: CVE из новостей плюс новые записи CISA KEV.
+        mentioned: dict[str, str] = {}
+        for item in items:
+            for cve in item.cves:
+                mentioned.setdefault(cve, item.summary)
+        collected = self._collector.collect(mentioned, since.date(), self._recently_listed(day))
+        warnings += collected.warnings
+
+        # 4. Сохраняем выпуск (если за день уже был выпуск, объединяем).
+        if items or collected.vulnerabilities:
+            digest = Digest(date=day, items=items, vulnerabilities=collected.vulnerabilities,
+                            warnings=warnings, generated_at=started.isoformat(timespec="seconds"))
+            existing = self._repo.load(day)
+            if existing is not None:
+                digest = existing.merge(digest)
+            self._repo.save(digest)
+            self._markdown.write(digest, self._s.digests_dir)
+            log.info("Выпуск %s: новостей %d, уязвимостей %d", day, len(digest.items),
+                     len(digest.vulnerabilities))
+        else:
+            log.info("Новых материалов нет")
+
+        # 5. Обновляем состояние. Время успеха двигаем только если ничего не потеряно.
+        if not failed:
+            self._state.mark_success(started)
+        self._state.prune(started.date(), self._s.seen_retention_days, self._s.seen_max_entries)
+        self._state.save()
+
+        # 6. Пересобираем сайт и ленту для бегущей строки.
+        self._site.build()
+        return 0
+
+    def _recently_listed(self, today: str) -> frozenset[str]:
+        """CVE из выпусков за последние дни (кроме сегодняшнего), чтобы не повторять их как новые."""
+        listed: set[str] = set()
+        for day in [d for d in self._repo.list_days() if d != today][:3]:
+            previous = self._repo.load(day)
+            if previous is not None:
+                listed.update(v.cve_id for v in previous.vulnerabilities)
+        return frozenset(listed)
+
+    def _window_start(self, now: datetime) -> datetime:
+        """Начало окна: последний успешный запуск (с небольшим нахлёстом), но не глубже трёх суток."""
+        floor = now - timedelta(hours=self._s.max_lookback_hours)
+        last = self._state.last_success
+        if last is None:
+            return now - timedelta(hours=self._s.default_window_hours)
+        return max(last - timedelta(minutes=self._s.overlap_minutes), floor)
+
+
+def build_default() -> DigestApplication:
+    """Собирает приложение из настоящих компонентов (сеть, нейросеть, файлы)."""
+    settings = Settings()
+    http = HttpClient(settings.http_timeout, settings.http_retries)
+    chat = OpenAiChatClient.from_env()
+    repository = DigestRepository(settings.digests_dir)
+    collector = VulnerabilityCollector(
+        KevClient(http, settings.kev_url),
+        NvdClient(http, settings.nvd_url, settings.nvd_api_key),
+        DescriptionTranslator(chat),
+        settings.max_vulnerabilities,
+    )
+    return DigestApplication(
+        settings=settings,
+        state=StateStore(settings.state_file, settings.legacy_seen_file),
+        fetcher=FeedFetcher(settings.feeds, http, settings.max_chars, settings.max_articles),
+        summarizer=ArticleSummarizer(chat),
+        collector=collector,
+        repository=repository,
+        markdown=MarkdownExporter(),
+        site=SiteBuilder(settings, repository),
+    )
+
+
+def main() -> int:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    try:
+        return build_default().run()
+    except Exception:  # noqa: BLE001 - последний рубеж: пишем причину и сообщаем GitHub об ошибке
+        log.exception("Запуск завершился ошибкой")
+        return 1
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
