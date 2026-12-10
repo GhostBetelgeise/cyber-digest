@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T09:07:04+00:00",
+ "generated_at": "2026-12-10T10:32:10+00:00",
  "items": [
   {
    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
@@ -26,6 +26,16 @@
    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
    "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
    "category": "уязвимости",
    "importance": 5,
    "tags": [
