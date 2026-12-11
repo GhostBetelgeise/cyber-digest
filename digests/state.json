@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-10T11:27:11.143076+00:00",
+ "last_success": "2026-12-11T06:15:30.260695+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -61,6 +61,24 @@
   "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": "2026-12-10",
   "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": "2026-12-10",
   "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/": "2026-12-10",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/": "2026-12-10"
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/": "2026-12-10",
+  "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/": "2026-12-11",
+  "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": "2026-12-11",
+  "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": "2026-12-11",
+  "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html": "2026-12-11",
+  "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/": "2026-12-11",
+  "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/": "2026-12-11",
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/": "2026-12-11",
+  "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html": "2026-12-11",
+  "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html": "2026-12-11"
  }
 }
