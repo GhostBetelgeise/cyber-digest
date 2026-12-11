@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T06:15:30+00:00",
+ "generated_at": "2026-12-11T21:59:39+00:00",
  "items": [
   {
    "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
@@ -73,6 +73,26 @@
    ]
   },
   {
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 5,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "source": "BleepingComputer",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
    "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
    "source": "BleepingComputer",
@@ -100,26 +120,6 @@
    "importance": 4,
    "tags": [
     "утечки"
-   ]
-  },
-  {
-   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-   "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
    ]
   }
  ]

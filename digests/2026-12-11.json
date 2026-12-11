@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:15:30+00:00",
+  "generated_at": "2026-12-11T21:59:39+00:00",
   "warnings": [],
   "items": [
     {
@@ -193,6 +193,210 @@
       "importance": 4,
       "cves": [],
       "published": "2026-12-10T10:45:54+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "summary": "Ирландская авиакомпания Ryanair сообщила об утечке данных у своего стороннего провайдера платёжных услуг APEXX. По её данным, персональная информация примерно 500 000 пассажиров оказалась скомпрометирована.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-11T20:16:48+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "summary": "Пользователи универсальных пультов Logitech Harmony с 9 декабря сталкиваются с масштабным сбоем облачного сервиса. Из-за него многие не могут управлять телевизорами, домашними кинотеатрами и другими устройствами. По данным BleepingComputer, проблема длится уже несколько дней.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-11T19:28:28+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "summary": "Министерство внутренних дел Чехии отключило свои ИТ-системы в качестве профилактической меры после кибератаки, которую власти описали как «очень серьёзную и мощную». В тексте статьи нет подробностей о характере атаки.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-11T18:20:25+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "summary": "В библиотеке orjson для Python обнаружено несколько критических уязвимостей, которые до сих пор не исправлены. Злоумышленники могут использовать их для повышения привилегий, доступа к конфиденциальной информации и выполнения произвольного кода.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T17:48:35+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "summary": "Image-Line рассылает пользователям FL Studio письма с требованием установить важное обновление безопасности. Оно устраняет уязвимость выполнения кода во всех версиях от FruityLoops 2.7 до 2026.1. Через специально подготовленный файл проекта .flp можно выполнить код на компьютере пользователя. Компания сообщила, что до конца 2026 года не встречала вредоносных файлов проектов.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T17:30:58+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "summary": "Прокуратура Ольденбурга и Криминальная полиция земли Нижняя Саксония (LKA) в совместном пресс-релизе от 8 декабря сообщили об изъятии сайтов группировки-вымогателя Chaos. Следователи продолжали наблюдение за группировкой после операции против BlackSuit в июле 2025 года и подтвердили связь Chaos с BlackSuit.",
+      "category": "вредоносное ПО",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-11T17:09:20+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "summary": "Злоумышленники эксплуатируют критическую уязвимость CVE-2026-140097 (CVSS 9.1) в Vite, инструменте сборки и сервере разработки для фронтенда, связанную с некорректным экранированием. С её помощью они доставляют загрузчик шеллкода на Rust, который развёртывает на скомпрометированных хостах C2-фреймворк Havoc. Шеллкод скрыт в данных о химии батарей.",
+      "category": "вредоносное ПО",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "published": "2026-12-11T16:41:37+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "summary": "Статья утверждает, что корпоративные команды вкладываются в защиту конечных точек, облачной инфраструктуры и систем идентификации, но мобильные сети остаются заметным слепым пятном. Автор призывает рассматривать мобильное соединение как критическую инфраструктуру и защищаться от угроз на уровне операторов связи.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-11T15:01:11+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "summary": "Исследователи Previdian зафиксировали, что злоумышленники сканируют уязвимость IIS2Bleed в драйвере Windows HTTP.sys, недавно исправленную Microsoft. Компания обнаружила активность против CVE-2026-145705 (CVSS 7.5) на своих honeypot-ловушках. По заголовку, атаки NemesIIS затронули более 3200 серверов.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "published": "2026-12-11T13:37:18+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "summary": "Pentera сообщила, что ИИ-агент, тестируя сайт розничного магазина, обнаружил, что оформление заказа принимает цену, переданную клиентом. Товар стоил 599,99 доллара, но агент оформил заказ за 1 цент, и магазин подтвердил его. Эта проверка была частью 202-минутной оценки безопасности, проведённой Pentera.",
+      "category": "уязвимости",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-11T12:40:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "summary": "GitHub подтвердила, что в ходе атаки на цепочку поставок в мае были раскрыты данные, которые корпоративные клиенты передавали компании. По итогам завершённой проверки похищено около 4 300 внутренних репозиториев, что примерно на 500 больше первоначальной оценки. Затронутых клиентов уведомили.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T12:00:03+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "summary": "GitHub в обновлении, опубликованном в четверг, сообщила, что в ходе инцидента в мае 2026 года злоумышленники взломали примерно 4300 внутренних репозиториев. Статья опубликована BleepingComputer.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T10:58:58+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "summary": "F5 Networks призвала клиентов установить патчи для уязвимостей в BIG-IP APM, AI Guardrails и AI Red Team. По сообщению, эти уязвимости использовались в атаках как zero-day.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-11T09:34:17+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "summary": "Уязвимость в Microsoft SharePoint Server использовалась как zero-day кластером кибершпионажа Plume Castle (ранее UNC6851), предположительно связанным с Китаем, за два месяца до выпуска патча Microsoft. По данным GTIG и Mandiant, группа проводила несколько многомесячных вторжений. В заголовке также упоминается атака на NetScaler с буткитом, устойчивым к перепрошивке.",
+      "category": "APT",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T09:19:37+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "summary": "Microsoft работает над устранением известной проблемы, из-за которой часть пользователей не может войти в учётные записи через Windows Hello после установки декабрьского обновления безопасности KB5135566. Проблема касается только некоторых клиентов и не связана с эксплуатацией уязвимости.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-11T08:23:15+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "summary": "С релиза 19.2 (июль) GitLab скрыто встраивает в страницы задач (work items) инструкции для ИИ-агентов для программирования, и этот блок поставляется в самом продукте. Одна из инструкций направляет агентов к файлу на gitlab.com, который компания может изменить в любой момент.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-11T08:13:21+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "summary": "Citizen Lab (Университет Торонто) сообщила, что iPhone таиландского оппозиционного лидера Натталонга Рюнпаньявута взламывали не менее пяти раз в период с февраля по июнь с помощью шпионского ПО компании Paragon. Некоторые функции этого ПО, включая кражу сообщений, были рассчитаны на сохранение после перезагрузок и обновлений iOS. Lab не связала атаки с каким-либо клиентом Paragon.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T07:19:57+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "summary": "Citrix опубликовала обновления безопасности для шести критических уязвимостей в продуктах NetScaler ADC, NetScaler Gateway и NetScaler Console, которые развёртываются клиентами самостоятельно. По описанию, уязвимости могут позволить удалённое выполнение кода и обход аутентификации. Компания заявляет, что при разработке стала использовать анализ кода с помощью ИИ.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T07:06:30+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "summary": "По сообщению BleepingComputer, неизвестные злоумышленники недавно взломали US Cyber Command (USCYBERCOM), которое координирует военные киберoперации США и защищает сети Министерства обороны. Согласно заголовку статьи, атака также связана с целями в Пентагоне.",
+      "category": "прочее",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T07:04:46+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "summary": "Злоумышленники используют вредоносное расширение Chrome под названием WalletLink, которое перехватывает сеансы онлайн-банкинга на компьютерах Windows. Оно незаметно меняет получателя, а иногда и сумму переводов, которые жертва совершает сама. Об этом сообщила компания Cleafy, занимающаяся предотвращением мошенничества.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-11T06:35:13+00:00"
     }
   ],
   "vulnerabilities": [
@@ -248,6 +452,22 @@
       ]
     },
     {
+      "cve_id": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "description": "Vite — фреймворк для инструментов фронтенд-разработки на JavaScript. В версиях с 4.0.0 до 6.4.6, 7.3.8, 8.1.7, 8.2.5 и 8.3.7 включительно, а также в vite-plus до 1.5.1, сетевой сервер разработки встраивает идентификаторы модулей, полученные из запроса, из виртуальных модулей __vite-browser-external:<suffix> и __vite-optional-peer-dep:<suffix> в доверенный генерируемый JavaScript без экранирования.",
+      "severity": "critical",
+      "cvss_score": 9.1,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-11",
+      "due_date": "2026-12-14",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-14.",
+      "advisory_urls": [
+        "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+      ]
+    },
+    {
       "cve_id": "CVE-2026-0342",
       "vendor": "Palo Alto Networks",
       "product": "PAN-OS",
@@ -279,6 +499,20 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
         "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
       ]
+    },
+    {
+      "cve_id": "CVE-2026-145705",
+      "vendor": "",
+      "product": "",
+      "description": "Чтение за пределами границ буфера в Windows HTTP.sys позволяет неавторизованному злоумышленнику раскрыть информацию по сети.",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
     }
   ]
 }
