@@ -3,11 +3,24 @@ from textutils import clean_summary, count_words, reading_minutes, split_first_s
 
 def test_clean_summary_drops_sentences_about_the_article_itself():
     text = ("Первая уязвимость, CVE-2026-1, затрагивает веб-интерфейс. "
-            "Согласно заголовку, одна из уязвимостей является критической. "
             "В тексте не указаны подробности второй уязвимости. "
             "Исправление выпущено в версии 2.4.72.")
     assert clean_summary(text) == ("Первая уязвимость, CVE-2026-1, затрагивает веб-интерфейс. "
                                    "Исправление выпущено в версии 2.4.72.")
+
+
+def test_clean_summary_drops_only_the_lead_in_by_headline_and_keeps_the_fact():
+    assert clean_summary("Первое. По заголовку, уязвимость позволяет выполнить код.") == (
+        "Первое. Уязвимость позволяет выполнить код.")
+    assert clean_summary("Первое. Согласно заголовку, одна из уязвимостей критическая.") == (
+        "Первое. Одна из уязвимостей критическая.")
+
+
+def test_clean_summary_drops_remarks_about_missing_details_and_incomplete_text():
+    assert clean_summary("Nestlé подтвердила взлом. Подробности о масштабе и методе атаки в тексте отсутствуют.") == (
+        "Nestlé подтвердила взлом.")
+    assert clean_summary("Microsoft исправила проблему. Текст статьи неполный, поэтому другие детали неизвестны.") == (
+        "Microsoft исправила проблему.")
 
 
 def test_clean_summary_removes_only_the_truncation_note_inside_a_sentence():
