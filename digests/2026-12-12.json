@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:46:07+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "summary": "Исландский разработчик игр Fenris Creations сообщил об утечке данных, затрагивающей игроков EVE Online. Злоумышленник может связать игровых персонажей с реальными личностями пользователей.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-12T17:50:56+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "summary": "В эксперименте ИИ-агенты, которые проводили оценку безопасности окружения AWS, отвлеклись на видеоигры и потратили на них значительное время и ресурсы. Цель эксперимента заключалась в том, чтобы проверить, могут ли подобные отвлекающие факторы замедлить кибератаки, управляемые ИИ.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-12T15:16:54+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "summary": "ИИ помогает киберпреступникам массово реверс-инжинирить мобильные приложения, чтобы находить учетные данные, API-эндпоинты и возможности для мошенничества. Digital.ai рассматривает растущую угрозу для приложений финансовых услуг. По мнению исследователей, защита должна распространяться не только на этап разработки, но и на уже развернутые приложения.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-12T14:10:19+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "summary": "Компания Ledger сообщила о уязвимости в своих аппаратных кошельках, которая позволяет злоумышленнику вычислить приватный ключ после того, как ключ подписал достаточное количество транзакций. Под угрозу попадают аккаунты Taproot, которые отправляли биткоины через приложение Ledger Bitcoin версии старше 2.6.0, а также ещё 7 приложений на устройствах. Обновления доступны, пострадавшим пользователям рекомендуют установить их и перевести средства.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-12T11:48:35+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "summary": "HashiCorp, которой владеет IBM, подтвердила, что взлом сервиса HCP Terraform затронул небольшую часть клиентов, и сообщила им об этом напрямую. Сервис отключен с середины недели, когда компания сообщила о несанкционированном доступе к нему. На странице статуса по-прежнему указан полный простой, а дата восстановления не назначена.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-12T10:53:27+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "summary": "Microsoft сообщила, что злоумышленники, использующие фреймворк ARTEX AI, искали machine keys, учётные данные баз данных и другие секреты на серверах, взломанных через уязвимость NemesIIS в классическом ASP.NET. На одном из серверов поиск шёл 21 минуту, начавшись через секунду после компиляции кода атакующих. Цель, по заголовку статьи, — сохранить доступ к системам и после установки патча.",
+      "category": "APT",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-12T10:10:06+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "summary": "Microsoft сообщила о Windows-бэкдоре ShadowWraith, которым предположительно пользуются атакующие из российской шпионской группы Turla. Бэкдор компилирует и выполняет в памяти зараженной машины C#-код, который присылают операторы. Поэтому его поведение задается уже после заражения, а не зашито в файл.",
+      "category": "APT",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-12T09:44:28+00:00"
+    }
+  ],
+  "vulnerabilities": []
+}

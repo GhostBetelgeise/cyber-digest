@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-11T23:56:00.294060+00:00",
+ "last_success": "2026-12-12T20:46:07.799477+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -99,6 +99,13 @@
   "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html": "2026-12-11",
   "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": "2026-12-11",
   "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": "2026-12-11",
-  "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html": "2026-12-11"
+  "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html": "2026-12-11",
+  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": "2026-12-12",
+  "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": "2026-12-12",
+  "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": "2026-12-12",
+  "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": "2026-12-12",
+  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": "2026-12-12",
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": "2026-12-12",
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": "2026-12-12"
  }
 }
