@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-12T22:44:16.695692+00:00",
+ "last_success": "2026-12-13T19:57:45.784578+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -106,6 +106,8 @@
   "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": "2026-12-12",
   "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": "2026-12-12",
   "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": "2026-12-12",
-  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": "2026-12-12"
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": "2026-12-12",
+  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": "2026-12-13",
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": "2026-12-13"
  }
 }

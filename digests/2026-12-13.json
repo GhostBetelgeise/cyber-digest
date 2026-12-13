@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T19:57:45+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "summary": "Cloudflare выведет свой публичный DNS-резолвер 1.1.1.1 из Бельгии 2 января 2027 года. Причиной называется судебное решение, которое обязывает компанию блокировать доступ к сайтам, нарушающим авторские права.",
+      "category": "регуляторика",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-13T15:26:13+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "summary": "Связанная с Китаем группа использует приманки, посвящённые наводнениям в Непале и Тибете в августе 2026 года, чтобы атаковать тибетские организации. Целевые фишинговые рассылки направлены на доставку импланта Sliver, а кампания по заголовку затрагивает более 200 целей. Volexity относит активность к шпионской группе StormBamboo (ранее StormCloud), которая пересекается с кластерами Bronze Highland.",
+      "category": "APT",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-13T06:14:43+00:00"
+    }
+  ],
+  "vulnerabilities": []
+}
