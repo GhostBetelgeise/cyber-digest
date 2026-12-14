@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T22:43:27+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "summary": "Хакеры использовали официальный канал уведомлений плагина Popup Maker для WordPress в ходе атаки на цепочку поставок. Через этот канал распространялся вредоносный JavaScript. По заголовку, цель атаки — встраивание бэкдоров на сайты WordPress.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T21:56:54+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "summary": "Официальный установщик и пакеты обновлений почтового клиента Mailbird для Windows были модифицированы в ходе атаки на цепочку поставок. Изменённые файлы доставляли вредоносное ПО, которое давало злоумышленникам доступ к системам Windows.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T20:59:49+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "summary": "В широко используемой Python-библиотеке fastcore обнаружена критическая уязвимость. Она остаётся непропатченной через пять месяцев после ответственного раскрытия мейнтейнеру. Для уязвимости уже доступен proof-of-concept эксплойт.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T19:32:22+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "summary": "Злоумышленники выдавали себя за более чем 100 доверенных брендов, включая GitHub, Cisco, Accenture, Hilton, American Airlines и UBS, в активной кампании SoftSeal, которую отследили в Guardio. Они использовали Microsoft 365, чтобы обойти проверки почтовой аутентификации и попадать во входящие пользователей. Кампания началась в октябре 2026 года, а по оценкам, было отправлено десятки миллионов писем.",
+      "category": "прочее",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T17:01:55+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "summary": "Международная правоохранительная операция «Dystopia» объявила о демонтаже инфраструктуры группировки-вымогателя Akira, которая атаковала сотни жертв по всему миру и получила сотни миллионов долларов. Операция проведена 9 декабря 2026 года, в ходе неё изъято более 300 серверов и доменов и около 3 млн евро. Также арестован 25-летний гражданин Украины в Румынии в связи с деятельностью группировки.",
+      "category": "вредоносное ПО",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-14T16:52:05+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "summary": "В ходе международной операции правоохранительных органов против группы вымогателей Akira в Румынии задержан предполагаемый участник. Изъяты или нарушена работа более 300 серверов и доменов, а также изъято более 3 млн евро в криптовалюте и фиатной валюте.",
+      "category": "вредоносное ПО",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-14T16:36:17+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "summary": "Обзор недели в The Hacker News: атакующие распространяли вредоносный код через форум объявлений плагина, а облачный сервис заставил ИИ-ассистента отправить приватные данные с компьютера пользователя. Часть аппаратных криптокошельков была подменена ещё до продажи, а злоумышленники использовали корпоративных ботов компании. В заголовке также упомянуты 0-day в Microsoft IIS, шпионское ПО для iPhone и поддельные ИИ-инструменты.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-14T15:37:39+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "summary": "Статья описывает тактику программ-вымогателей, которые атакуют инфраструктуру резервного копирования, чтобы лишить жертву возможности восстановления до шифрования систем. Kaseya советует провайдерам управляемых услуг (MSP) рассматривать резервные копии как базовый механизм безопасности и объединять предотвращение, обнаружение и восстановление для повышения устойчивости клиентов.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-14T15:01:11+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "summary": "Злоумышленники отправили более 10 миллионов фишинговых писем, выдавая себя за известные бренды, которые прошли проверку аутентификации почты Microsoft 365. Для этого они использовали уязвимость в сервисе, получившую название SoftSeal. По заголовку, под подделку попали более 100 брендов.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T14:04:56+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "summary": "Компания Kryptos Logic из США поставляла нулевые дни (zero-day), которые шпионское ПО Predator от Intellexa использовало для взлома телефонов в период не менее 2021–2024 годов. Об этом сообщили Amnesty International Security Lab и редакция Lighthouse Reports. Компания подтвердила сотрудничество с Intellexa и заявила, что прекратила его после узнавания о санкциях Минфина США против Intellexa.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T13:16:33+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "summary": "Злоумышленники скомпрометировали Python-пакет «zotero-mcp-server», который связывает ИИ-ассистентов с менеджером научных ссылок Zotero, и использовали его для распространения загрузчика вредоносного ПО. Вредонос нацелен на системы Windows и macOS. Согласно заголовку, был взломан официальный релиз пакета.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T13:16:08+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "summary": "Microsoft напомнила администраторам, что Windows Server 2016 в следующем месяце достигнет окончания поддержки и перестанет получать обновления безопасности. Новость касается жизненного цикла продукта, а не конкретной уязвимости.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-14T12:53:26+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "summary": "Microsoft расследует сбои при установке обновлений безопасности за декабрь 2026 года. По данным статьи, проблема затрагивает системы, на которые ранее устанавливались обновления, выпущенные начиная с октября.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-14T11:46:23+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "summary": "Статья посвящена безопасности CI/CD-конвейеров: важно контролировать, кто может изменять рабочие процессы, к каким производственным системам имеют доступ задания и как используются учетные данные для развертывания. Автор предлагает управлять CI/CD-процессами с доступом к продакшену так же, как привилегированными учетными записями. В качестве примера приводится типичное задание развертывания, которое получает облачные учетные данные, публикует контейнерный образ и обновляет производственный сервис.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-14T11:40:03+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "summary": "Некоторые официальные установщики для Windows и обновления внутри приложения Mailbird Next, переработанной версии почтового клиента Mailbird, были модифицированы и содержали вредоносное ПО. По словам компании, оно давало потенциальному злоумышленнику возможность проникнуть в заражённый компьютер, но подтвердить, использовал ли его кто-либо, компания не может. Легитимные и подменённые пакеты имели одинаковый номер версии 4.38.2.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T10:59:08+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "summary": "Компания Deloitte, крупный игрок в сфере аудита и консалтинга, уведомляет сотрудников, что злоумышленники получили доступ к их записям о зарплате и персональным данным в сентябре. Событие описано как утечка данных, затрагивающая внутренние данные сотрудников.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-14T10:40:07+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "summary": "Блокчейн-обозреватель Etherscan сообщил, что часть его серверов была скомпрометирована через эксплуатацию двух недавно раскрытых уязвимостей: NemesIIS в Microsoft ASP.NET и IIS2Bleed в Internet Information Services (IIS). Атакующие использовали эти уязвимости для проникновения в серверы компании.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "published": "2026-12-14T10:03:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "summary": "Правительство Индии обязало мессенджеры WhatsApp, Telegram и Signal с 1 января 2027 года создавать новые аккаунты только с привязкой к SIM-карте. Существующие на 31 декабря 2026 года аккаунты также должны автоматически пройти привязку к SIM.",
+      "category": "регуляторика",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-14T09:28:23+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "summary": "Microsoft выпустила экстренные обновления для устранения известной проблемы, из-за которой после установки обновления безопасности Windows 11 KB5135566 возникают сбои при использовании громкой связи по Bluetooth. Проблема касается функциональности, а не безопасности, и связана с обновлением текущего месяца.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-14T08:44:29+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "summary": "Злоумышленники эксплуатируют недавно исправленную критическую уязвимость CVE-2026-140097 (CVSS 9.1) в Vite, связанную с некорректным экранированием, чтобы развернуть новый имплант. Он предназначен для кражи учетных данных и токенов AI-инструментов для программирования, включая Claude Code, OpenAI Codex, Google Antigravity и Gemini CLI.",
+      "category": "вредоносное ПО",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "published": "2026-12-14T07:57:25+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "summary": "Mitel выпустила обновлённый скрипт усиления защиты (hardening script), который помогает клиентам снизить риски из-за уязвимостей в MiCollab и MiVoice Business Solution Virtual Instance (MiVB SVI). По словам компании, эти уязвимости уже эксплуатируются атакующими. Системы, доступные из недоверенных сетей, требуют особого внимания, а исправления пока не выпущены.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-14T07:48:35+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "description": "Неправильный контроль генерации кода («code injection») в .NET Framework позволяет неавторизованному злоумышленнику выполнять код через сеть.",
+      "severity": "critical",
+      "cvss_score": 9.8,
+      "exploited": true,
+      "ransomware": true,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-12.",
+      "advisory_urls": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "description": "Vite — это фреймворк для инструментов фронтенд-разработки на JavaScript. В версиях с 4.0.0 до 6.4.6, 7.3.8, 8.1.7, 8.2.5 и 8.3.7 включительно, а также в vite-plus до 1.5.1, сетевой сервер разработки встраивает идентификаторы модулей, полученные из запроса, из виртуальных модулей __vite-browser-external:<suffix> и __vite-optional-peer-dep:<suffix> в доверенный генерируемый JavaScript без экранирования.",
+      "severity": "critical",
+      "cvss_score": 9.1,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-11",
+      "due_date": "2026-12-14",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-14.",
+      "advisory_urls": [
+        "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+        "https://github.com/vitejs/vite/commit/4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1",
+        "https://github.com/vitejs/vite/commit/517affb174632db347a6a2426f12eab020277946"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-145705",
+      "vendor": "",
+      "product": "",
+      "description": "Чтение за пределами буфера в Windows HTTP.sys позволяет неавторизованному злоумышленнику раскрывать информацию по сети.",
+      "severity": "high",
+      "cvss_score": 7.5,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    }
+  ]
+}
