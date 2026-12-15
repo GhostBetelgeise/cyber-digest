@@ -52,11 +52,16 @@ jobs:
           TELEGRAM_POST_FULL_DAY: ${{ inputs.post_full_day }}
         run: python src/main.py
 
+      # Сводка в README: дни отслеживания и статистика за неделю. Сбой здесь не должен ломать выпуск.
+      - name: Update README stats
+        continue-on-error: true
+        run: python src/readme_stats.py
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add digests docs
+          git add digests docs README.md
           git diff --cached --quiet || git commit -m "digest $(date -u +%F)"
           git pull --rebase
           git push
