@@ -1,10 +1,10 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T22:43:27+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T12:27:26+00:00",
  "items": [
   {
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
    "source": "The Hacker News",
    "category": "вредоносное ПО",
    "importance": 5,
@@ -13,113 +13,73 @@
    ]
   },
   {
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
    "source": "BleepingComputer",
    "category": "вредоносное ПО",
-   "importance": 4,
+   "importance": 5,
    "tags": [
     "вредоносное ПО"
    ]
   },
   {
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "source": "BleepingComputer",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "source": "BleepingComputer",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
    "source": "The Hacker News",
-   "category": "прочее",
+   "category": "вредоносное ПО",
    "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "source": "BleepingComputer",
+   "category": "прочее",
+   "importance": 3,
    "tags": [
     "прочее"
    ]
   },
   {
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
    "source": "BleepingComputer",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
+   "category": "прочее",
    "importance": 3,
    "tags": [
-    "вредоносное ПО"
+    "прочее"
+   ]
+  },
+  {
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "source": "BleepingComputer",
+   "category": "прочее",
+   "importance": 3,
+   "tags": [
+    "прочее"
+   ]
+  },
+  {
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 3,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "source": "The Hacker News",
+   "category": "прочее",
+   "importance": 2,
+   "tags": [
+    "прочее"
    ]
   }
  ]

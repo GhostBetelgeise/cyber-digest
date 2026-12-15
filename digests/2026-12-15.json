@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T12:27:26+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "summary": "Австралийская розничная сеть Woolworths сообщила о потере продаж на сумму 180 миллионов долларов после кибератаки, из-за которой на прошлой неделе пришлось отключить интернет-магазин. Статья является краткой, поэтому подробности атаки в ней представлены лишь частично.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-15T11:14:19+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "summary": "Статья рассказывает о рисках безопасности при расширении числа «гражданских разработчиков», то есть сотрудников без профильной подготовки, таких как специалисты финансов и маркетинга. ИИ-ассистенты позволяют им создавать приложения за считанные минуты, а агенты копируют ключи доступа в код, логи и транскрипты. Авторы советуют перехватывать учётные данные в момент ввода или вставки, поскольку ротация ключей медленна и рискованна.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-15T11:00:00+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "summary": "Microsoft предупредила, что системы без TPM 2.0 могут столкнуться с проблемами производительности и зависаниями после установки обновлений безопасности за ноябрь 2026 года. Сообщение опубликовано на сайте BleepingComputer. Уязвимости и эксплуатация в тексте не упоминаются.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-15T09:54:27+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "summary": "Исследователи ESET раскрыли детали самораспространяющегося червя, который эксплуатирует недавно исправленную критическую уязвимость Microsoft ASP.NET CVE-2026-142748 (CVSS 9.8, также называемую NemesIIS) для заражения уязвимых серверов IIS. Уязвимость позволяет удалённо выполнять код без аутентификации. Авторы назвали червь NemesIIS Autohunt, и он предназначен для поиска уязвимых систем.",
+      "category": "вредоносное ПО",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "published": "2026-12-15T09:27:30+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "summary": "Новые атаки используют самораспространяющееся вредоносное ПО, которое сканирует и эксплуатирует системы Microsoft IIS и ASP.NET, уязвимые к критической уязвимости NemesIIS. Злоумышленники автоматизируют эксплуатацию этой уязвимости.",
+      "category": "вредоносное ПО",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "published": "2026-12-15T08:55:30+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "summary": "Microsoft выпускает экстренные hotpatch-обновления для устранения сбоев запуска Windows на устройствах, где установлены обновления KB5135659, KB5143587 или KB5143900 (hotpatch за декабрь 2026). Исправление выпускается вне обычного графика обновлений.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-15T08:47:51+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "summary": "Исследователи обнаружили 19 вредоносных дополнений для Firefox, которые выдают себя за диагностические инструменты и нацелены на корпоративных клиентов Banco do Brasil. По данным Socket, дополнения доступны на официальном сайте Mozilla Add-ons. После установки они могут похищать данные для интернет-банкинга, включая пароли, cookies и одноразовые коды.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-15T08:46:42+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "summary": "Книжная сеть Barnes & Noble предупредила клиентов, что их данные были раскрыты после взлома одного из её поставщиков услуг. Компания сообщила об инциденте в рамках уведомления пользователей.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-15T07:29:12+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "description": "Неправильный контроль генерации кода («code injection») в .NET Framework позволяет неавторизованному злоумышленнику выполнять код по сети.",
+      "severity": "critical",
+      "cvss_score": 9.8,
+      "exploited": true,
+      "ransomware": true,
+      "kev_date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-12.",
+      "advisory_urls": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      ]
+    }
+  ]
+}
