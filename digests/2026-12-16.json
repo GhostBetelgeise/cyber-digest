@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T15:59:37+00:00",
+  "generated_at": "2026-12-16T17:36:23+00:00",
   "warnings": [],
   "items": [
     {
@@ -251,6 +251,46 @@
         "CVE-2026-123903"
       ],
       "published": "2026-12-16T05:46:48+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "summary": "Федеральное ведомство по информационной безопасности Германии (BSI) начало показывать предупреждение на экранах Android-устройств, зараженных бэкдором Keenadu. Этот бэкдор поставляется с завода в прошивке и предустановленных приложениях дешевых планшетов. Ведомство отправляет команды самой вредоносной программе через соединения, перенаправленные на его серверы, а та выводит предупреждение на экран.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-16T17:00:55+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "summary": "Атакующие похитили действующие секреты из CI-систем, которые собирают и публикуют язык программирования Julia, включая 4 ключа доступа AWS и 2 токена публикации PyPI. По словам мейнтейнеров, проблема с доступом устранена, пользователям не нужно ничего предпринимать. Собственные проверки проекта не выявили подменённых артефактов.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-16T16:56:17+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "summary": "Вредоносная программа RandReaper, написанная на Rust и работающая на уровне UEFI, использовалась в деструктивной атаке на израильскую компанию. Она стирает данные на встроенных и съёмных дисках, маскируя свою работу под легитимную операцию Windows CHKDSK.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-16T16:46:07+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "summary": "Исследователи описали новый бэкдор Pendlock, написанный на Rust, который запускается только на машинах, одобренных оператором. По данным Bitdefender, он обнаружен в двух атаках на британскую и итальянскую организации. Впервые его зафиксировали в октябре 2026 года.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-16T15:16:11+00:00"
     }
   ],
   "vulnerabilities": [
