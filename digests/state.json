@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-16T02:39:34.730429+00:00",
+ "last_success": "2026-12-16T15:59:37.695660+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -147,6 +147,20 @@
   "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/": "2026-12-16",
   "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": "2026-12-16",
   "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": "2026-12-16",
-  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": "2026-12-16"
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": "2026-12-16",
+  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": "2026-12-16",
+  "https://thehackernews.com/2026/12/rebuild-planet.html": "2026-12-16",
+  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/": "2026-12-16",
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/": "2026-12-16",
+  "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html": "2026-12-16",
+  "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html": "2026-12-16",
+  "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html": "2026-12-16"
  }
 }
