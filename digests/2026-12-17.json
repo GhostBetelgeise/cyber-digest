@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:42:09+00:00",
+  "generated_at": "2026-12-17T13:47:13+00:00",
   "warnings": [],
   "items": [
     {
@@ -179,6 +179,56 @@
       "importance": 4,
       "cves": [],
       "published": "2026-12-16T18:15:05+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "summary": "Еврокомиссия оштрафовала TikTok на рекордные 1,91 млрд евро (около 2 млрд долларов) за нарушение Закона о цифровых услугах (DSA). По данным источника, компания не устранила влияние своего зависимого дизайна на благополучие пользователей.",
+      "category": "регуляторика",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T13:24:48+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "summary": "Исследователи Reflectiz обнаружили WebRTC-скиммер для платёжных карт на восьми сайтах. Злоумышленники используют легитимную CDN jsDelivr и маскируют вредоносный JavaScript под Vue, jQuery и Bootstrap. Загрузчик открывает WebRTC-канал данных на UDP-порту 40000 и выполняет полученный код через eval.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-17T12:57:41+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "summary": "Автор статьи заявляет, что ИИ-системы всё лучше находят и эксплуатируют программные уязвимости, и это заметно меняет киберbезопасность. Текст обрывается на упоминании того, что 9 декабря CISA добавила шесть уязвимостей в каталог Known Exploited Vulnerabilities на основании подтверждённой эксплуатации.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T12:40:00+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "summary": "Microsoft сообщает, что пользователям может понадобиться переустановка Windows для устранения известной проблемы, из-за которой не устанавливается обновление безопасности за декабрь 2026 года. Проблема затрагивает процесс установки обновления, а не сама уязвимость.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T12:21:42+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "summary": "Google согласилась выплатить 1 млрд долларов, чтобы урегулировать претензии Федеральной торговой комиссии США (FTC) по поводу нарушений конфиденциальности детей, связанных с Gemini. Регулятор назвал эту сумму крупнейшей, когда-либо взысканной за нарушение Children's Online Privacy Protection Rule. По условиям соглашения родители и школы смогут пользоваться поисковой системой Google без режима ИИ.",
+      "category": "регуляторика",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T11:30:39+00:00"
     }
   ],
   "vulnerabilities": [
