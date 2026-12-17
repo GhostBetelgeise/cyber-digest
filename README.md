@@ -17,30 +17,30 @@
 <!-- stats:start -->
 ## Статистика
 
-Отслеживание ведётся **7 дней** (с 10.12.2026), выпусков сохранено: 7. Обновлено 16.12.2026 (UTC).
+Отслеживание ведётся **8 дней** (с 10.12.2026), выпусков сохранено: 8. Обновлено 17.12.2026 (UTC).
 
-### За неделю (10.12.2026 – 16.12.2026)
+### За неделю (11.12.2026 – 17.12.2026)
 
 | Показатель | Значение |
 |---|---|
 | Выпусков | 7 |
-| Новостей | 112 |
-| Уязвимостей в таблице | 17 |
-| Из них эксплуатируются | 13 |
+| Новостей | 121 |
+| Уязвимостей в таблице | 33 |
+| Из них эксплуатируются | 28 |
 
-Главные темы: уязвимости (35), прочее (31), вредоносное ПО (25), утечки (15), APT (4).
+Главные темы: уязвимости (40), прочее (29), вредоносное ПО (26), утечки (19), APT (5).
 
-Источники: BleepingComputer (57), The Hacker News (55).
+Источники: BleepingComputer (61), The Hacker News (60).
 
 Самые опасные CVE недели (ссылки ведут в NVD):
 
 | CVE | Продукт | Опасность | CVSS | Эксплуатируется |
 |---|---|---|---|---|
+| [CVE-2025-46337](https://nvd.nist.gov/vuln/detail/CVE-2025-46337) | ADOdb ADOdb | Критическая | 10.0 | да |
+| [CVE-2026-131524](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | Критическая | 10.0 | да |
+| [CVE-2022-0342](https://nvd.nist.gov/vuln/detail/CVE-2022-0342) | Zyxel Multiple Firewalls | Критическая | 9.8 | да |
+| [CVE-2024-38474](https://nvd.nist.gov/vuln/detail/CVE-2024-38474) | Apache HTTP Server | Критическая | 9.8 | да |
 | [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | Broadcom VMware vCenter Server | Критическая | 9.8 | да |
-| [CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | ONLYOFFICE Workspace | Критическая | 9.8 | да |
-| [CVE-2026-142748](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) | Microsoft .NET Framework | Критическая | 9.8 | да |
-| [CVE-2026-147577](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager | Критическая | 9.8 | да |
-| [CVE-2026-145717](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) | F5 BIG-IP APM | Критическая | 9.3 | да |
 
 <!-- stats:end -->
 

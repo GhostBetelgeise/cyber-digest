@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-16T17:36:23.127846+00:00",
+ "last_success": "2026-12-17T11:42:09.229450+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -165,6 +165,23 @@
   "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html": "2026-12-16",
   "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": "2026-12-16",
   "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/": "2026-12-16",
-  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html": "2026-12-16"
+  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html": "2026-12-16",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": "2026-12-17",
+  "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": "2026-12-17",
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": "2026-12-17",
+  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": "2026-12-17",
+  "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": "2026-12-17",
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": "2026-12-17",
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": "2026-12-17",
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/": "2026-12-17",
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": "2026-12-17",
+  "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/": "2026-12-17"
  }
 }
