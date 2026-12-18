@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-18T11:21:45.371952+00:00",
+ "last_success": "2026-12-18T13:23:11.341038+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -210,6 +210,10 @@
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": "2026-12-18",
   "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": "2026-12-18",
   "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html": "2026-12-18",
-  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": "2026-12-18"
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": "2026-12-18"
  }
 }

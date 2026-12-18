@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T11:21:45+00:00",
+ "generated_at": "2026-12-18T13:23:11+00:00",
  "items": [
   {
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -45,6 +45,16 @@
   {
    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "source": "BleepingComputer",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
    "source": "BleepingComputer",
    "category": "уязвимости",
    "importance": 5,
@@ -110,16 +120,6 @@
    "importance": 4,
    "tags": [
     "уязвимости"
-   ]
-  },
-  {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
    ]
   }
  ]

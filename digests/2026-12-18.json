@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T11:21:45+00:00",
+  "generated_at": "2026-12-18T13:23:11+00:00",
   "warnings": [],
   "items": [
     {
@@ -241,6 +241,46 @@
       "importance": 4,
       "cves": [],
       "published": "2026-12-17T13:51:19+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "В прокси LiteLLM обнаружены критические уязвимости, которые позволяют любому вызывающему с действующим ключом получить полный административный контроль над шлюзом. Через них также можно прочитать хранимые секреты, включая ключи API поставщиков ИИ и мастер-ключ. Разработчики раскрыли проблемы в пяти бюллетенях безопасности.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-18T12:02:23+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "Предположительно иранская кибершпионская кампания использует поддельные страницы Atlantic Council и CBS News для распространения бэкдоров под macOS и Windows, согласно исследованию Iru. Цель атак — фellows аналитических центров, бывшие чиновники и внешние эксперты. Первые признаки активности зафиксированы в июле 2026 года.",
+      "category": "APT",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-18T11:37:38+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "summary": "Статья утверждает, что меры защиты AI-приложений пока не проходят регулярной проверки так, как межсетевые экраны, EDR и почтовые шлюзы. Большинство таких механизмов были включены в продуктив и признаны рабочими без тестирования на реальные prompt injection и jailbreak-атаки. Материал посвящён тому, как доказать эффективность AI-guardrails на практике.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-18T11:25:19+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "summary": "Barracuda Networks выпустила патчи для уязвимости в Email Security Gateway (ESG), которую атакующие эксплуатировали в атаках с внедрением команд. По заголовку, уязвимость использовалась как zero-day.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-18T11:24:48+00:00"
     }
   ],
   "vulnerabilities": [
