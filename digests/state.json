@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-17T13:47:13.385204+00:00",
+ "last_success": "2026-12-18T11:21:45.371952+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -187,6 +187,29 @@
   "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": "2026-12-17",
   "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html": "2026-12-17",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": "2026-12-17",
-  "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html": "2026-12-17"
+  "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html": "2026-12-17",
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": "2026-12-18",
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": "2026-12-18",
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": "2026-12-18",
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": "2026-12-18",
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": "2026-12-18",
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": "2026-12-18",
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": "2026-12-18",
+  "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html": "2026-12-18",
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": "2026-12-18"
  }
 }

@@ -1,40 +1,10 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T13:47:13+00:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T11:21:45+00:00",
  "items": [
   {
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 5,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 5,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 5,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
    "source": "BleepingComputer",
    "category": "уязвимости",
    "importance": 5,
@@ -43,18 +13,8 @@
    ]
   },
   {
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "category": "уязвимости",
-   "importance": 5,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
    "source": "The Hacker News",
    "category": "уязвимости",
    "importance": 5,
@@ -63,48 +23,38 @@
    ]
   },
   {
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "source": "BleepingComputer",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
    "category": "уязвимости",
-   "importance": 4,
+   "importance": 5,
    "tags": [
     "уязвимости"
    ]
   },
   {
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
    "source": "BleepingComputer",
    "category": "вредоносное ПО",
-   "importance": 4,
+   "importance": 5,
    "tags": [
     "вредоносное ПО"
    ]
   },
   {
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
    "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 4,
+   "category": "уязвимости",
+   "importance": 5,
    "tags": [
-    "утечки"
+    "уязвимости"
    ]
   },
   {
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
    "source": "The Hacker News",
    "category": "уязвимости",
    "importance": 4,
@@ -113,13 +63,63 @@
    ]
   },
   {
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "source": "BleepingComputer",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "source": "The Hacker News",
+   "category": "утечки",
+   "importance": 4,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "source": "The Hacker News",
    "category": "уязвимости",
    "importance": 4,
    "tags": [
     "уязвимости"
+   ]
+  },
+  {
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 4,
+   "tags": [
+    "утечки"
    ]
   }
  ]

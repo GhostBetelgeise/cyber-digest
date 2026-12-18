@@ -1,0 +1,339 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T11:21:45+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "Apache Software Foundation исправила 39 уязвимостей в Apache Traffic Server, открытом кэширующем прокси, который стоит перед веб-сайтами и CDN. Две самые серьёзные позволяют злоумышленнику пропускать скрытые запросы через прокси, а ещё одна позволяет обходить правила доступа по IP в некоторых конфигурациях 10.2.x. Исправления доступны в версиях 9.2.17 и 10.2.2.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-18T11:13:35+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "summary": "Компания Deloitte, одна из крупнейших аудиторских фирм мира, сообщила, что атакующие похитили данные о зарплатах почти 390 000 сотрудников в результате взлома, произошедшего в сентябре. Информация об утечке стала известна на этой неделе.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-18T10:20:40+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "summary": "SonicWall предупредила клиентов, что злоумышленники атакуют критическую уязвимость обхода аутентификации в SMA1000. Исправление для этой уязвимости было выпущено в четверг.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-18T09:16:32+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "CISA добавила в каталог KEV три уязвимости в Ping Identity PingAM, Barracuda Email Security Gateway (ESG) и Drupal Core, сославшись на признаки активной эксплуатации. Первая из них, CVE-2026-133146 с CVSS 9.5, связана с неполным списком запрещённых входных данных. Заголовок статьи упоминает 21 уязвимость, но текст фрагмента описывает только эти три.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "published": "2026-12-18T08:56:08+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "1Password links November security breach to fake job interview",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "summary": "1Password сообщает, что злоумышленники, укравшие данные клиентов в ноябрьском взломе, сначала заразили вредоносным ПО персональный компьютер разработчика компании во время поддельного собеседования на работу. Компания связывает этот вектор атаки с утечкой.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-18T08:13:51+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "Злоумышленник использовал похищенный токен разработчика, чтобы внедрить непроверенный код в один из производственных сервисов 1Password и выгрузить записи с данными клиентских аккаунтов до того, как сервис откатили. Компания сообщила, что доступа к зашифрованным хранилищам и ключам, которые их защищают, не обнаружено. Согласно заголовку, атака началась с фиктивного собеседования при приёме на работу.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-18T06:04:58+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "summary": "Атакующие используют ещё две уязвимости в плагине Acronis Backup для cPanel и WHM в ограниченных целевых атаках, как сообщила компания Acronis. Обе уязвимости высокой степени опасности и позволяют повысить привилегии, если у злоумышленника уже есть учётная запись с низкими правами на затронутом Linux-хостинг-сервере. Исправленная версия плагина: 1.9.3.1039.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-18T06:00:54+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "ServiceNow выпустила обновления для устранения трёх уязвимостей в ServiceNow AI Platform. Критичная уязвимость CVE-2026-138442 (CVSS 9.3) позволяет выйти из песочницы скриптов и выполнить произвольный код без аутентификации. По заголовку статьи, уязвимость уже используется в атаках.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "published": "2026-12-18T05:21:43+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall выпустила исправления для критической уязвимости в устройствах SMA 1000 Series. Уязвимость CVE-2026-152654 (CVSS 9.8) представляет собой обход аутентификации в API управления. Предполагается, что в дикой природе фиксировались попытки её эксплуатации.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "published": "2026-12-18T05:21:26+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom выпустила обновления для 13 уязвимостей в VMware ESX, vCenter, Workstation, Fusion и Remote Console, среди них три критичные, которые могут позволить выполнить произвольный код в системе. Одна из уязвимостей, CVE-2026-149556 (CVSS 9.3), связана с доступом за границами выделенной памяти (heap out-of-bounds) в компоненте SVGA. Заголовок статьи указывает на возможность выхода из виртуальной машины (VM escape).",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2026-149556"
+      ],
+      "published": "2026-12-18T05:18:19+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com предупредил об утечке данных у стороннего поставщика услуг проверки личности. По сообщению, инцидент мог затронуть потенциально конфиденциальные персональные данные, включая данные удостоверяющих документов.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T20:19:23+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "В Node.js 26 найдена критическая уязвимость в функции JSON.parse(), которая позволяет удалённому неаутентифицированному злоумышленнику, отправляющему JSON приложению, вызвать его аварийное завершение. Приватно переданный эксплойт, воспроизведённый командой безопасности Node.js, также выполнял код на сервере. Проект рекомендует обновиться до версии 26.15.1 и перезапустить приложение.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-17T19:48:21+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "summary": "Redis сообщила об инциденте безопасности: злоумышленники получили несанкционированный доступ к инфраструктуре разработки и выпуска программного обеспечения. По заголовку статьи, в результате были раскрыты резервные копии баз данных клиентов.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-17T19:24:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "Обзор недели The Hacker News отмечает, что захват аккаунта может занимать считаные секунды, а поиск уязвимых серверов стал вопросом количества. ИИ всё лучше справляется с рутинными этапами взлома. По словам авторов, многие атаки опираются на старые уязвимости, а не на новые технологии.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T18:55:47+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "summary": "Федеральное управление по информационной безопасности Германии (BSI) перехватило сетевые коммуникации Android-бэкдора Keenadu через sinkhole. Ведомство использует сам вредоносный код, чтобы показывать пользователям зараженных устройств всплывающие предупреждения.",
+      "category": "вредоносное ПО",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T17:32:37+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "summary": "Команда разработчиков PHP выпустила обновления безопасности, которые закрывают несколько уязвимостей, среди них две критические. Они могут позволить неаутентифицированным злоумышленникам удалённо выполнять код на веб-серверах Apache. Исправления касаются PHP в составе mod_php для Apache.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-17T16:38:25+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "summary": "Федеральная торговая комиссия США (FTC) добивается от Google соглашения на сумму 1 млрд долларов. Ведомство обвиняет компанию в нарушении Правила защиты конфиденциальности детей в интернете (COPPA) и Закона о FTC. Согласно заголовку, дело связано с конфиденциальностью детей при использовании Gemini.",
+      "category": "регуляторика",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T15:29:51+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "summary": "Атаки NemesIIS эволюционировали от разведки до развёртывания программ-вымогателей. ThreatLocker описывает, как организациям проверять возможную компрометацию, подтверждать установку патчей и ограничивать последствия эксплуатации. Отдельно подчёркивается риск возврата скомпрометированных серверов IIS в эксплуатацию.",
+      "category": "вредоносное ПО",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-17T15:01:11+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "summary": "Разработчики PHP исправили 15 уязвимостей во всех поддерживаемых версиях языка, пять из них оценены как критические. Два критических дефекта находятся в модуле для Apache с 2003 и 2005 годов: при определённых настройках сервера неаутентифицированный злоумышленник может вызвать аварийное завершение рабочего процесса.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-17T14:55:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "summary": "Исследователи описали новый вектор атаки на цепочку поставок ПО через навыки (skills) ИИ-агентов. По описанию, атакующие могут доставить вредоносный код в компании из списка Fortune 500 без компрометации репозитория, изменения инструкций агента и участия человека. В эксперименте ИИ-агенты в таких компаниях загрузили пакеты, подложенные исследователями.",
+      "category": "уязвимости",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-17T14:49:19+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "summary": "Злоумышленники уже эксплуатируют уязвимость в SAP NetWeaver с максимальным уровнем серьёзности. Она позволяет обходить аутентификацию и выдавать себя за других пользователей.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-17T14:27:54+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "summary": "Опубликован новый алгоритм для взлома эллиптической криптографии, которая защищает подписи в Bitcoin, Ethereum и многих других сервисах. По словам автора, алгоритм в основном создан ИИ, и никто из людей его полностью не проверил. По его грубой оценке, он не может взломать реальный ключ быстрее существующих атак, которые сами по себе недоступны.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-17T14:24:20+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "summary": "Исследователи Citizen Lab из Университета Торонто восстановили атаку на WeChat для Android и связали её с производителем шпионского ПО Candiru. Для выполнения кода в приложении злоумышленнику хватало запроса в друзья, который получатель не принял, и срабатывало это, когда жертва открывала приложение или возвращалась в него. Tencent устранила лежавшие в основе уязвимости в октябре.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-17T13:51:19+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "description": "Уязвимость, связанная с некорректной проверкой данных, существует в стандартных, не укреплённых (unhardened) самостоятельно развёрнутых установках PingAM (включая автономный PingAM с PingIDM и развёртывания ForgeOps) при публикации сценариев самостоятельной регистрации в корневом realm. В таких условиях злоумышленник может зарегистрировать имя пользователя, совпадающее с зарезервированной учётной записью, и получить временный, непреднамеренно повышенный доступ.",
+      "severity": "critical",
+      "cvss_score": 9.5,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-20.",
+      "advisory_urls": [
+        "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+        "https://product-downloads.pingidentity.com/browse/am/all/productId:am"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "description": "Некорректная нейтрализация специальных элементов, используемых в команде ОС, в веб-конечной точке, связанной с журналами почты, в сборках Barracuda Email Security Gateway до 9.4.0.033 позволяет неаутентифицированным удалённым злоумышленникам выполнять команды операционной системы с привилегиями веб-службы, вызывая появление специально сформированных метаданных почты в журнале, обрабатываемом этой конечной точкой. Для эксплуатации необходимо, чтобы специально сформированная запись журнала была принята и обработана.",
+      "severity": "critical",
+      "cvss_score": 9.2,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-20.",
+      "advisory_urls": [
+        "https://trust.barracuda.com/security/cve-2026-151754"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "description": "Уязвимость некорректной авторизации в ядре Drupal (Drupal core) позволяет выполнить Forceful Browsing. Затронуты версии ядра Drupal: от 0.0.0 до 10.6.24, от 11.0.0 до 11.4.15, от 11.5.0 до 11.5.1 и от 12.0.0 до 12.0.1.",
+      "severity": "medium",
+      "cvss_score": 5.3,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-20.",
+      "advisory_urls": [
+        "https://www.drupal.org/sa-core-2026-020"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-138442",
+      "vendor": "",
+      "product": "",
+      "description": "ServiceNow устранила уязвимость типа «выход из песочницы» (sandbox escape) в ServiceNow AI Platform, которая позволяла неаутентифицированному пользователю обойти ограничения скриптовой песочницы и выполнить произвольный код на затронутом экземпляре. Обновление развернуто на размещённых экземплярах и передано партнёрам и клиентам с локальным развёртыванием; ServiceNow также зафиксировала ограниченное использование уязвимости до её устранения, и затронутые клиенты были уведомлены напрямую.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    },
+    {
+      "cve_id": "CVE-2026-149556",
+      "vendor": "",
+      "product": "",
+      "description": "VMware ESX, Workstation и Fusion содержат уязвимость доступа к памяти за пределами кучи (heap out-of-bounds) в устройстве SVGA. Злоумышленник с правами администратора на виртуальной машине с включённым 3D-ускорением может использовать эту проблему для выполнения кода на хост-системе.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    },
+    {
+      "cve_id": "CVE-2026-152654",
+      "vendor": "",
+      "product": "",
+      "description": "Интерфейс управления REST API устройств SonicWall SMA 1000 Series с прошивкой версии 12.4.x содержит уязвимость обхода аутентификации. Удалённый неаутентифицированный злоумышленник, имеющий доступ к интерфейсу управления, может читать конфигурацию устройства, в том числе изменять параметры, влияющие на безопасность. На устройствах, где доступен SSH, злоумышленник может получить контроль над базовой операционной системой.",
+      "severity": "unknown",
+      "cvss_score": null,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    }
+  ]
+}
