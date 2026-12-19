@@ -17,20 +17,20 @@
 <!-- stats:start -->
 ## Статистика
 
-Отслеживание ведётся **9 дней** (с 10.12.2026), выпусков сохранено: 9. Обновлено 18.12.2026 (UTC).
+Отслеживание ведётся **10 дней** (с 10.12.2026), выпусков сохранено: 10. Обновлено 19.12.2026 (UTC).
 
-### За неделю (12.12.2026 – 18.12.2026)
+### За неделю (13.12.2026 – 19.12.2026)
 
 | Показатель | Значение |
 |---|---|
 | Выпусков | 7 |
-| Новостей | 115 |
-| Уязвимостей в таблице | 35 |
-| Из них эксплуатируются | 27 |
+| Новостей | 118 |
+| Уязвимостей в таблице | 45 |
+| Из них эксплуатируются | 37 |
 
-Главные темы: уязвимости (39), прочее (24), вредоносное ПО (23), утечки (19), APT (5).
+Главные темы: уязвимости (42), вредоносное ПО (25), прочее (25), утечки (18), регуляторика (5).
 
-Источники: The Hacker News (61), BleepingComputer (54).
+Источники: The Hacker News (62), BleepingComputer (56).
 
 Самые опасные CVE недели (ссылки ведут в NVD):
 
@@ -38,9 +38,9 @@
 |---|---|---|---|---|
 | [CVE-2025-46337](https://nvd.nist.gov/vuln/detail/CVE-2025-46337) | ADOdb ADOdb | Критическая | 10.0 | да |
 | [CVE-2026-131524](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | Критическая | 10.0 | да |
+| [CVE-2026-146868](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | Mitel MiCollab and MiVoice | Критическая | 9.9 | да |
 | [CVE-2022-0342](https://nvd.nist.gov/vuln/detail/CVE-2022-0342) | Zyxel Multiple Firewalls | Критическая | 9.8 | да |
 | [CVE-2024-38474](https://nvd.nist.gov/vuln/detail/CVE-2024-38474) | Apache HTTP Server | Критическая | 9.8 | да |
-| [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | Broadcom VMware vCenter Server | Критическая | 9.8 | да |
 
 <!-- stats:end -->
 

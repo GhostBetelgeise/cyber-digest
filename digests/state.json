@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-18T13:23:11.341038+00:00",
+ "last_success": "2026-12-19T10:48:03.936108+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -214,6 +214,16 @@
   "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": "2026-12-18",
   "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html": "2026-12-18",
   "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html": "2026-12-18",
-  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": "2026-12-18"
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": "2026-12-18",
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": "2026-12-19",
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": "2026-12-19",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": "2026-12-19",
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": "2026-12-19",
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": "2026-12-19",
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": "2026-12-19",
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": "2026-12-19",
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": "2026-12-19",
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": "2026-12-19",
+  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": "2026-12-19"
  }
 }
