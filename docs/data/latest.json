@@ -1,31 +1,11 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T10:48:03+00:00",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T10:51:57+00:00",
  "items": [
   {
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 5,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "The Hacker News",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
    "category": "вредоносное ПО",
    "importance": 4,
    "tags": [
@@ -33,73 +13,13 @@
    ]
   },
   {
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "source": "BleepingComputer",
    "category": "утечки",
    "importance": 4,
    "tags": [
     "утечки"
-   ]
-  },
-  {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 4,
-   "tags": [
-    "прочее"
-   ]
-  },
-  {
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 3,
-   "tags": [
-    "прочее"
-   ]
-  },
-  {
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "source": "BleepingComputer",
-   "category": "уязвимости",
-   "importance": 3,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 2,
-   "tags": [
-    "прочее"
    ]
   }
  ]

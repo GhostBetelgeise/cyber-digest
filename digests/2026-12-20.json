@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:51:57+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "summary": "Злоумышленники оставляют в GitHub-тикетах с баг-репортами адаптированные «фиксы», которые побуждают пользователей выполнить PowerShell-команду для установки вредоносного ПО. Такие комментарии появились в репозиториях OpenAI Codex и Anthropic Claude Code, а также в десятках других проектов.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-19T15:26:32+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "summary": "Японская игровая компания Konami сообщила, что злоумышленники получили доступ к системам, где хранятся данные аккаунтов в её интернет-магазине Konami Style, начиная с 2003 года. По заголовку, под угрозой может оказаться до 2,24 миллиона аккаунтов.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-19T15:17:34+00:00"
+    }
+  ],
+  "vulnerabilities": []
+}

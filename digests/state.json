@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-19T12:46:26.422338+00:00",
+ "last_success": "2026-12-20T10:51:57.699423+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -224,6 +224,8 @@
   "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": "2026-12-19",
   "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": "2026-12-19",
   "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": "2026-12-19",
-  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": "2026-12-19"
+  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": "2026-12-19",
+  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": "2026-12-20",
+  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": "2026-12-20"
  }
 }
