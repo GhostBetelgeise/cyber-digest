@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:00:29+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "summary": "Сервис Have I Been Pwned (HIBP) сообщил, что злоумышленники, взломавшие системы швейцарской компании Nestlé, похитили адреса электронной почты и другие персональные данные более 1 миллиона аккаунтов. Инцидент затрагивает пользователей, чьи данные попали в утечку.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-21T12:56:24+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "European railway operator Eurostar discloses data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "summary": "Оператор Eurostar, управляющий крупнейшей высокоскоростной железнодорожной сетью Западной Европы, сообщил об утечке данных. Злоумышленники похитили информацию клиентов, при этом количество пострадавших не раскрыто.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-21T11:38:02+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "summary": "Исследователи ESET описали два семейства мобильного вредоносного ПО, которое распространяется через мошенническую инвестиционную платформу AuroraEx. На Android устанавливается GhostBroker, на iPhone DarkSwordBroker. По заголовку, кампания нацелена на более чем 150 приложений криптокошельков.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-21T11:30:25+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "summary": "Статья утверждает, что срок перехода на постквантовую криптографию раньше 2030 года: NIST заявляет, что установит более ранний срок, а Chrome уже назначил 15 марта 2027 года. Поводом стала теоретическая квантовая атака на математическую основу ML-KEM и ML-DSA, опубликованная Anthropic 30 ноября. Атака не ломает ни один из стандартов, и NIST сохраняет уверенность в них.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-21T11:30:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "summary": "ФБР предупреждает о социально-инженерной кампании, которую проводит связанная с Северной Кореей группировка TraderTraitor (также известная как Jade Sleet, Slow Pisces и UNC4899). Цель атак — сотрудники DevOps-подразделений компаний в сфере блокчейна и криптовалют, а злоумышленники хотят украсть виртуальные активы. По заголовку, фиктивная компания этой группы связана с кражей у Binance на 6,3 млрд долларов.",
+      "category": "APT",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-21T07:27:23+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "summary": "Сообщается, что критическая уязвимость обхода аутентификации в Keycloak используется в атаках. Злоумышленники могут захватывать учетные записи, в том числе администраторские, без знания пароля и без прохождения многофакторной аутентификации (MFA). Информация о масштабе атак в тексте статьи не подтверждена.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-21T03:53:54+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "summary": "Хакер приговорен к 100 месяцам лишения свободы за работу с группировкой, связанной с российским государством, которая взламывала и нарушала работу систем объектов нефтегазовой инфраструктуры в США. Статья описывает именно это приговор и характер атак на энергетический сектор.",
+      "category": "APT",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-20T15:26:44+00:00"
+    }
+  ],
+  "vulnerabilities": []
+}
