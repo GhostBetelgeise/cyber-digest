@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T13:00:29+00:00",
+ "generated_at": "2026-12-21T16:14:53+00:00",
  "items": [
   {
    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
@@ -30,6 +30,36 @@
    "importance": 4,
    "tags": [
     "уязвимости"
+   ]
+  },
+  {
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 4,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
    ]
   },
   {
@@ -63,13 +93,33 @@
    ]
   },
   {
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "The Hacker News",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "source": "BleepingComputer",
    "category": "прочее",
-   "importance": 2,
+   "importance": 3,
    "tags": [
     "прочее"
+   ]
+  },
+  {
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "category": "прочее",
+   "importance": 3,
+   "tags": [
+    "прочее"
+   ]
+  },
+  {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 3,
+   "tags": [
+    "утечки"
    ]
   }
  ]

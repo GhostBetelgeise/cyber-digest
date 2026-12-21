@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-21T13:00:29.258449+00:00",
+ "last_success": "2026-12-21T16:14:53.205663+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -233,6 +233,12 @@
   "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html": "2026-12-21",
   "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html": "2026-12-21",
   "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": "2026-12-21",
-  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": "2026-12-21"
+  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": "2026-12-21",
+  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": "2026-12-21",
+  "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": "2026-12-21",
+  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html": "2026-12-21",
+  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": "2026-12-21",
+  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": "2026-12-21",
+  "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": "2026-12-21"
  }
 }
