@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T12:21:01+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "summary": "Статья описывает социальную инженерию через службу поддержки: в Teams приходит сообщение от «IT Service Desk», которое помечено как внешнее, но выглядит как обычная просьба. Злоумышленник под предлогом проблемы с почтовым ящиком просит разрешить удалённую сессию через Quick Assist и назвать код, а срочность усиливает давление. Материал подчёркивает, что проверка личности должна работать в обе стороны.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-23T11:43:04+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "Кластер из девяти новостных сайтов в ОАЭ, Турции, Аргентине, Венесуэле, Нигерии и Грузии отдавал эксплойт-цепочки Coruna и DarkSword. Среди них сайт Khaleej Times. По заголовку, цель атаки - кража паролей, сообщений и криптокошельков с iPhone.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T11:41:17+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "summary": "Финансовая компания Voya Financial сообщила об утечке данных. Злоумышленники взломали её онлайн-порталы и похитили персональные данные нескольких тысяч финансовых консультантов.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-23T10:40:05+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "summary": "Злоумышленник, взломавший облачный сервис Scylla Cloud на прошлой неделе, повторно проник в систему в субботу, используя украденные учётные данные. ScyllaDB уже удалила эти данные с сервера сборки Jenkins, но сервисы, выпустившие учётные данные, продолжали их принимать. Расследование проводит фирма реагирования на инциденты NebuSec.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T10:00:46+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "ServiceNow предупредила клиентов о необходимости установить обновление для критической уязвимости нулевого дня в платформе AI Platform. По данным компании, злоумышленники уже эксплуатируют эту уязвимость в реальных атаках.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-23T09:34:17+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "summary": "Гражданин Израиля и России с двойным гражданством признал себя виновным в отмывании почти 3 млн долларов, украденных в августе 2022 года в результате взлома криптомоста Nomad Bridge. Согласно заголовку, общая сумма кражи составила около 190 млн долларов. Взлом относится к одним из крупнейших в истории DeFi (децентрализованных финансов).",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-23T08:30:49+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "summary": "WhatsApp начала внедрять гибридную постквантовую защиту сквозного шифрования личных чатов на мобильных устройствах и в веб-версии, как сообщила Meta в понедельник. Обновление сочетает существующее шифрование с новыми методами, рассчитанными на устойчивость к будущим квантовым компьютерам. Оно направлено на риск того, что переписка, записанная сегодня, может быть расшифрована через годы.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-23T08:21:46+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "summary": "Злоумышленники, получившие доступ к облачной службе Ivanti Service Desk, использовали украденные там учетные данные, чтобы попасть в среды Microsoft клиентов. Там они создали собственные секреты приложений и входили через них. Microsoft отметила, что одна только замена украденных учетных данных не закрывает злоумышленникам путь обратно.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T08:06:55+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "summary": "Страховая компания Sompo Japan Insurance сообщила о кибератаке, о которой ранее объявила в этом месяце. По её оценке, в результате инцидента могли быть скомпрометированы до 27,57 млн записей с данными клиентов.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-22T22:32:06+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Австралийский технологический дистрибьютор Dicker Data подтвердил, что хакеры взломали среду управления его Microsoft Cloud Solution Provider (CSP) и получили доступ к нескольким арендаторам (tenancies). Одна из крупнейших компаний-дистрибьюторов технологий в Австралии оказалась скомпрометирована.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-22T21:25:12+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "summary": "Немецкие власти установили подростка, которого подозревают в управлении даркнет-площадкой Prime Market для продажи наркотиков. Платформа была создана с помощью AI-агентов.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-22T18:50:58+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "Организация W3C сбросила пароли всех учётных записей после взлома своей сети. Злоумышленник проник через публичный HTML-валидатор и скопировал хранилище хэшей паролей пользователей. По данным организации, он находился во внутренних системах 32 часа, пока его не отключили.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-22T17:42:41+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Исследователи ZeroBEC описали ранее не фиксировавшийся фишинговый набор Demon Cookies, который использует техники adversary-in-the-middle (AitM). Он позволяет красть доступ к учётным записям Microsoft 365 даже при включённой многофакторной аутентификации (MFA). Кампания с его использованием была обнаружена 11 декабря 2026 года и маскировалась под запрос на подпись через Adobe Sign.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-22T17:31:20+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "summary": "Злоумышленники заполнили верхние позиции рейтинга skills.sh платформы Vercel тысячами вредоносных навыков для AI-агентов. Эти навыки доставляют для Windows вредоносное ПО, которое крадёт данные браузеров, криптокошельки и сессии Steam и Roblox. Vercel удалила 9 100 вредоносных навыков.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-22T16:32:08+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "summary": "Почтовая служба США (USPS) подтвердила факт киберинцидента после того, как группа вымогателей The Cabal заявила о краже данных клиентов, сотрудников и финансовой информации ведомства. Сведения о краже исходят от группы и в тексте статьи не подтверждены USPS.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-22T15:36:47+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Исследователи сообщили об атаке на цепочку поставок против PyMilvus, официального Python SDK для открытой векторной базы данных Milvus от Zilliz. По данным нескольких компаний, включая Aikido, Endor Labs, JFrog и Socket, версия 3.0.6 пакета на PyPI содержала вредоносный красть учётные данные, попавший в релиз через собственный конвейер выпуска проекта. Заголовок указывает, что цель атаки — учётные данные разработчиков облачных и AI-сервисов.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-22T14:53:38+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "description": "ServiceNow устранила уязвимость типа «выход из песочницы» в ServiceNow AI Platform, которая позволяла неаутентифицированному пользователю обойти ограничения скриптовой песочницы и выполнить произвольный код на затронутом экземпляре. Обновление развернуто на размещённых экземплярах и предоставлено партнёрам и клиентам с локальной установкой; ServiceNow зафиксировала ограниченное использование уязвимости до её устранения, и затронутые клиенты были уведомлены напрямую.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-25.",
+      "advisory_urls": [
+        "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+      ]
+    }
+  ]
+}

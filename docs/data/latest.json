@@ -1,10 +1,10 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T12:43:19+00:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:21:01+00:00",
  "items": [
   {
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
    "source": "BleepingComputer",
    "category": "уязвимости",
    "importance": 5,
@@ -13,48 +13,18 @@
    ]
   },
   {
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 4,
-   "tags": [
-    "прочее"
-   ]
-  },
-  {
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
    "source": "The Hacker News",
-   "category": "уязвимости",
+   "category": "вредоносное ПО",
    "importance": 4,
    "tags": [
-    "уязвимости"
+    "вредоносное ПО"
    ]
   },
   {
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "source": "The Hacker News",
-   "category": "APT",
-   "importance": 4,
-   "tags": [
-    "APT"
-   ]
-  },
-  {
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
    "source": "The Hacker News",
    "category": "утечки",
    "importance": 4,
@@ -63,28 +33,8 @@
    ]
   },
   {
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "source": "BleepingComputer",
-   "category": "APT",
-   "importance": 4,
-   "tags": [
-    "APT"
-   ]
-  },
-  {
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
    "source": "The Hacker News",
    "category": "утечки",
    "importance": 4,
@@ -93,8 +43,8 @@
    ]
   },
   {
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
    "source": "BleepingComputer",
    "category": "утечки",
    "importance": 4,
@@ -103,18 +53,68 @@
    ]
   },
   {
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 4,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
    "source": "The Hacker News",
-   "category": "прочее",
+   "category": "утечки",
+   "importance": 4,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "source": "BleepingComputer",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "category": "утечки",
    "importance": 3,
    "tags": [
-    "прочее"
+    "утечки"
    ]
   },
   {
-   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
    "source": "BleepingComputer",
    "category": "прочее",
    "importance": 3,
