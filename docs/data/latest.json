@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T12:21:01+00:00",
+ "generated_at": "2026-12-23T14:21:53+00:00",
  "items": [
   {
    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -103,23 +103,23 @@
    ]
   },
   {
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 3,
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
    "tags": [
-    "утечки"
+    "уязвимости"
    ]
   },
   {
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 3,
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "source": "The Hacker News",
+   "category": "утечки",
+   "importance": 4,
    "tags": [
-    "прочее"
+    "утечки"
    ]
   }
  ]

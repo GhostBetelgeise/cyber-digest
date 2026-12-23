@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T12:21:01+00:00",
+  "generated_at": "2026-12-23T14:21:53+00:00",
   "warnings": [],
   "items": [
     {
@@ -163,6 +163,46 @@
       "importance": 4,
       "cves": [],
       "published": "2026-12-22T14:53:38+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "summary": "Площадка инди-игр itch.io сообщила об утечке данных. Хакеры похитили информацию об учетных записях, зарегистрированных до апреля 2015 года, а также исходный код сайта со старого сервера.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-23T13:54:39+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "Уязвимость в валидации DNSSEC позволяла трём широко используемым DNS-резолверам (BIND, Knot Resolver и PowerDNS Recursor) возвращать поддельные адреса для несуществующих имён и помечать такие ответы как аутентифицированные. Для атаки злоумышленнику был нужен только собственный домен с DNSSEC-подписью, а перехват трафика не требовался.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T12:56:04+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "Проект Linux kernel объявил о 548 CVE за один день, что на 71% больше, чем за предыдущие две недели вместе взятые. Среди них уязвимость возрастом 14 лет в драйвере TUN, которая позволяет локальному пользователю без привилегий читать память ядра в системах, где ему разрешено создавать пространства имён и виртуальные сетевые устройства. Исправление уже включено в стабильные версии ядра.",
+      "category": "уязвимости",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-23T12:16:48+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Redis подтвердила, что учетные данные, похищенные при взломе её систем разработки на прошлой неделе, использовались для несанкционированного доступа. Компания ограничила обнаруженный доступ, продолжает фиксировать попытки использовать эти учетные данные и не выявила других затронутых клиентов.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T12:09:21+00:00"
     }
   ],
   "vulnerabilities": [

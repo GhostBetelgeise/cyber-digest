@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-23T12:21:01.452796+00:00",
+ "last_success": "2026-12-23T14:21:53.472569+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -274,6 +274,10 @@
   "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": "2026-12-23",
   "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": "2026-12-23",
   "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": "2026-12-23",
-  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": "2026-12-23"
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": "2026-12-23",
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": "2026-12-23",
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": "2026-12-23",
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": "2026-12-23",
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": "2026-12-23"
  }
 }
