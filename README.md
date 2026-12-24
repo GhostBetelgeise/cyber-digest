@@ -17,30 +17,30 @@
 <!-- stats:start -->
 ## Статистика
 
-Отслеживание ведётся **14 дней** (с 10.12.2026), выпусков сохранено: 14. Обновлено 23.12.2026 (UTC).
+Отслеживание ведётся **15 дней** (с 10.12.2026), выпусков сохранено: 15. Обновлено 24.12.2026 (UTC).
 
-### За неделю (17.12.2026 – 23.12.2026)
+### За неделю (18.12.2026 – 24.12.2026)
 
 | Показатель | Значение |
 |---|---|
 | Выпусков | 7 |
-| Новостей | 113 |
-| Уязвимостей в таблице | 38 |
-| Из них эксплуатируются | 34 |
+| Новостей | 107 |
+| Уязвимостей в таблице | 23 |
+| Из них эксплуатируются | 18 |
 
-Главные темы: уязвимости (36), утечки (28), прочее (24), вредоносное ПО (15), APT (7).
+Главные темы: уязвимости (35), утечки (26), прочее (22), вредоносное ПО (17), APT (6).
 
-Источники: The Hacker News (60), BleepingComputer (53).
+Источники: The Hacker News (58), BleepingComputer (49).
 
 Самые опасные CVE недели (ссылки ведут в NVD):
 
 | CVE | Продукт | Опасность | CVSS | Эксплуатируется |
 |---|---|---|---|---|
-| [CVE-2025-46337](https://nvd.nist.gov/vuln/detail/CVE-2025-46337) | ADOdb ADOdb | Критическая | 10.0 | да |
-| [CVE-2026-131524](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | Критическая | 10.0 | да |
 | [CVE-2026-146868](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | Mitel MiCollab and MiVoice | Критическая | 9.9 | да |
-| [CVE-2022-0342](https://nvd.nist.gov/vuln/detail/CVE-2022-0342) | Zyxel Multiple Firewalls | Критическая | 9.8 | да |
-| [CVE-2024-38474](https://nvd.nist.gov/vuln/detail/CVE-2024-38474) | Apache HTTP Server | Критическая | 9.8 | да |
+| [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | Ping Identity PingAM | Критическая | 9.5 | да |
+| [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | Six Apart Movable Type | Критическая | 9.3 | да |
+| [CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | ServiceNow ServiceNow AI Platform | Критическая | 9.3 | да |
+| [CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) | Критическая | 9.2 | да |
 
 <!-- stats:end -->
 

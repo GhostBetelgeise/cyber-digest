@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T14:21:53+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T12:30:16+00:00",
  "items": [
   {
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
    "category": "уязвимости",
    "importance": 5,
    "tags": [
@@ -13,98 +13,38 @@
    ]
   },
   {
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
    "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
+   "category": "уязвимости",
+   "importance": 5,
    "tags": [
-    "вредоносное ПО"
+    "уязвимости"
    ]
   },
   {
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
    "source": "BleepingComputer",
-   "category": "утечки",
+   "category": "уязвимости",
    "importance": 4,
    "tags": [
-    "утечки"
+    "уязвимости"
    ]
   },
   {
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
    "source": "BleepingComputer",
-   "category": "утечки",
+   "category": "уязвимости",
    "importance": 4,
    "tags": [
-    "утечки"
+    "уязвимости"
    ]
   },
   {
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "source": "BleepingComputer",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
    "source": "The Hacker News",
    "category": "уязвимости",
    "importance": 4,
@@ -113,13 +53,73 @@
    ]
   },
   {
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "source": "The Hacker News",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
    "category": "утечки",
    "importance": 4,
    "tags": [
     "утечки"
+   ]
+  },
+  {
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "source": "BleepingComputer",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "source": "BleepingComputer",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
    ]
   }
  ]

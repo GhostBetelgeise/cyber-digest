@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:30:16+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft предупредила клиентов о непропатченной уязвимости в протоколе SMB, который используется для общего доступа к файлам в сети. Атакующий может читать, изменять или удалять общие файлы без действительных учётных данных. Компания опубликовала меры снижения рисков до выхода исправления.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-24T10:50:25+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB предупредила о критической уязвимости в Ops Manager, которая позволяет атакующим сбросить пароль учётной записи Global Owner и получить полные права администратора. Уязвимость классифицирована как критическая.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-24T09:49:51+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Исследователи раскрыли детали скоординированной кампании, которая злоупотребляет репозиториями Hugging Face для разработки способов атак на инфраструктуру ИИ-моделей. По данным JFrog, в кампанию входят более 40 систематически названных репозиториев с вредоносными pickle-нагрузками, специально подготовленными файлами моделей и некорректными объектами SafeTensors.",
+      "category": "вредоносное ПО",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-24T09:24:19+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Европейские агентства по кибербезопасности предупредили об активной эксплуатации нескольких уязвимостей в устройствах Trellix HX. Заголовок указывает на три критичные уязвимости, включая командное выполнение с CVSS 10.0. Среди них CVE-2026-107101 (CVSS 9.2): обход аутентификации через внедрение заголовка Host, что может дать доступ к защищённой информации.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "published": "2026-12-24T09:24:16+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Microsoft предупредила о неисправленной уязвимости в подписи SMB в Windows 11 и Windows Server, которая позволяет обходить защиту файлового трафика от подмены. Атакующий, способный перехватить сессию, подписанную алгоритмом AES-GMAC, может подделывать трафик и читать, изменять или удалять файлы, доступные вошедшему пользователю, не имея учётной записи на сервере.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-24T06:32:03+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "CISA добавила в каталог KEV четыре уязвимости в Six Apart Movable Type и Quantum CatDV Server, указав на активную эксплуатацию. По заголовку, атакующие используют два zero-day в CatDV для создания административных учётных записей и записи файлов. Одна из уязвимостей, CVE-2026-156441 (CVSS v3 9.1), связана с отсутствием аутентификации для критичной функции.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "published": "2026-12-24T05:48:28+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio подтвердила, что утечка данных у её сторонного поставщика услуг Yotpo раскрыла информацию о клиентах Casio. По заголовку статьи, затронуты около 1,35 миллиона записей клиентов.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-23T20:56:29+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "summary": "Несколько федеральных ведомств Австралии временно отключают часть онлайн-сервисов на период рождественских и новогодних праздников. Мера принимается как превентивная мера кибербезопасности. Заголовок указывает, что цель — помешать хакерам.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-23T20:19:22+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic выпустила обновлённую версию своего инструмента OSS Scanner. По данным компании, мейнтейнеры открытого ПО исправили 21 337 уязвимостей, найденных этим сканером с момента запуска в октябре 2026 года. Всего по оценке сканер отправил 85 077 отчётов об уязвимостях по состоянию на 15 декабря 2026 года, а медианное время исправления составило 6,6 дня.",
+      "category": "уязвимости",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-23T19:36:16+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "summary": "Консорциум W3C сообщил о взломе своих систем, в результате которого были раскрыты учетные данные, внутренние базы данных, электронная почта, конфиденциальные документы и исходный код. В ответ W3C сбросил пароли всех учетных записей.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T18:33:14+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "summary": "Хакеры скомпрометировали сторонние скрипты, которые используют компании, включая DigiCert и Barnes & Noble. Внедрённый вредоносный код крал данные платёжных карт со страницы оформления заказа DigiCert.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T17:40:49+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "summary": "Исследователи описали новую вредоносную программу WA Sync, которая крадёт сессии WhatsApp Web, cookies браузера и сохранённые пароли. Атаки направлены на малый и средний бизнес в Азиатско-Тихоокеанском регионе, особенно в Юго-Восточной Азии. Через один скомпрометированный агент злоумышленники перехватывают корпоративные аккаунты WhatsApp, рассылают клиентам поддельные счета и получают доступ к почте, облачным сервисам и банковским данным.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T16:50:51+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "summary": "В MongoDB Ops Manager обнаружена критическая уязвимость, которая позволяет атакующему без учетной записи задать пароль другому локальному пользователю, включая Global Owner, самую привилегированную учетную запись консоли управления. Производитель раскрыл уязвимость CVE-2026-155101 и указал, что она затрагивает установки с включенной саморегистрацией новых пользователей, которую компания называет настройкой по умолчанию.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2026-155101"
+      ],
+      "published": "2026-12-23T16:09:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "summary": "Grafana Labs выпустила исправление для критической уязвимости в SQL Expressions, которая может привести к падению сервера и выполнению произвольного кода от имени процесса Grafana. Эксплуатировать её могут пользователи с ролью Viewer и посетители без учётных записей.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T15:43:25+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "summary": "Исследователи описали кампанию, в которой русскоязычный оператор с помощью инструмента для пентестов на основе ИИ взломал пять сайтов с играми и загрузками ПО. На этих сайтах легитимные файлы заменялись вредоносным ПО, дающим атакующему удалённый доступ к заражённым компьютерам. Среди пострадавших сайтов названы Vimm's Lair, MyRealGames и Ziperto.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T15:29:06+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "summary": "Компания Eclypsium в декабрьском отчёте InfraTrust предупреждает об атаках на сетевые устройства Fortinet, F5, Cisco и Palo Alto Networks. По её данным, злоумышленники всё чаще используют ИИ-агентов для эксплуатации уязвимостей.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-23T15:00:10+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "description": "Movable Type и PowerCMS содержат уязвимость внедрения команд ОС. Если удалённый неаутентифицированный злоумышленник отправит специально сформированный запрос к mt-wizard.cgi, может быть выполнена произвольная команда ОС.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-26.",
+      "advisory_urls": [
+        "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+        "https://movabletype.org/news/2026/12/mt-932-released.html",
+        "https://www.powercms.jp/news/cve-2026-125615.html"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "description": "Quantum CatDV Server до версии 10.8.1 некорректно ограничивает создание учетных записей пользователей. Удаленный атакующий может создать учетную запись (например, administrator) и использовать её для получения аутентифицированного доступа к приложению, что подтверждено эксплуатацией в реальных атаках в декабре 2026 года. Продукт ранее назывался Square Box (aka Squarebox) CatDV.",
+      "severity": "critical",
+      "cvss_score": 9.1,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-26.",
+      "advisory_urls": [
+        "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+        "https://www.squarebox.com/download/ServerReleaseNotes.html",
+        "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "description": "Movable Type содержит уязвимость, связанную с наблюдаемым расхождением (observable discrepancy), которая может позволить удалённому неаутентифицированному злоумышленнику получить конфиденциальную информацию.",
+      "severity": "high",
+      "cvss_score": 8.7,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-26.",
+      "advisory_urls": [
+        "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+        "https://movabletype.org/news/2026/12/mt-933-released.html"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "description": "Quantum CatDV Server до версии 10.8.1 позволяет аутентифицированным пользователям нарушать конфиденциальность и целостность данных через сеть; уязвимость эксплуатировалась в реальных атаках в декабре 2026 года. Продукт ранее назывался Square Box (также Squarebox) CatDV.",
+      "severity": "high",
+      "cvss_score": 8.1,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-26.",
+      "advisory_urls": [
+        "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+        "https://www.squarebox.com/download/ServerReleaseNotes.html",
+        "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-155101",
+      "vendor": "",
+      "product": "",
+      "description": "Несоответствие в обработке регистра Unicode в функции сброса пароля MongoDB Ops Manager позволяет неаутентифицированному злоумышленнику на установках с включённой саморегистрацией (по умолчанию) задать пароль другой локальной учётной записи, включая Global Owner. Это может привести к полному административному доступу к установке Ops Manager, несанкционированному чтению и изменению данных во всех организациях и проектах, а также к потере доступа затронутым пользователем.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    },
+    {
+      "cve_id": "CVE-2026-107101",
+      "vendor": "",
+      "product": "",
+      "description": "Уязвимость обхода аутентификации посредством инъекции в заголовок Host существует в HX версии 10.0.5. Она позволяет атакующему получить защищённую информацию.",
+      "severity": "critical",
+      "cvss_score": 9.2,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    }
+  ]
+}

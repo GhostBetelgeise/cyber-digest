@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-23T14:21:53.472569+00:00",
+ "last_success": "2026-12-24T12:30:16.179108+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -278,6 +278,22 @@
   "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": "2026-12-23",
   "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": "2026-12-23",
   "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": "2026-12-23",
-  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": "2026-12-23"
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": "2026-12-23",
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": "2026-12-24",
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": "2026-12-24",
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": "2026-12-24",
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": "2026-12-24",
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": "2026-12-24",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": "2026-12-24",
+  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": "2026-12-24",
+  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": "2026-12-24",
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": "2026-12-24",
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": "2026-12-24",
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": "2026-12-24",
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": "2026-12-24",
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": "2026-12-24",
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": "2026-12-24",
+  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": "2026-12-24",
+  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": "2026-12-24"
  }
 }
