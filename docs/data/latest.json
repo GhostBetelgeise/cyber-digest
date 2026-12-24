@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T12:30:16+00:00",
+ "generated_at": "2026-12-24T14:22:48+00:00",
  "items": [
   {
    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
@@ -16,6 +16,16 @@
    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
    "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
    "category": "уязвимости",
    "importance": 5,
    "tags": [
@@ -110,16 +120,6 @@
    "importance": 4,
    "tags": [
     "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "source": "BleepingComputer",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
    ]
   }
  ]

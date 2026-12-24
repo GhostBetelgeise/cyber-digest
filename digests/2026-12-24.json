@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T12:30:16+00:00",
+  "generated_at": "2026-12-24T14:22:48+00:00",
   "warnings": [],
   "items": [
     {
@@ -169,6 +169,26 @@
       "importance": 4,
       "cves": [],
       "published": "2026-12-23T15:00:10+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "summary": "KFC Japan сообщила о взломе стороннего облачного сервиса аналитики данных, которым пользовалась компания. В результате могли быть раскрыты персональные данные пользователей приложения KFC. По заголовку, затронуты до 17,45 млн клиентов.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-24T14:00:43+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "Компания PaperCut предупреждает, что злоумышленники используют инструменты на основе ИИ для эксплуатации сложных цепочек уязвимостей в доступных из интернета серверах PaperCut NG и MF. Атаки названы zero-day, то есть направлены на уязвимости, которые ещё не были исправлены.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-24T13:02:50+00:00"
     }
   ],
   "vulnerabilities": [
