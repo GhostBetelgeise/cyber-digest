@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T12:16:06+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Исследователи обнаружили новое поколение бэкдора BLINDINGCAN, которое использует связанная с КНДР группа Lazarus (также известна как Hidden Cobra). Атака была направлена на машину в Японии в ноябре 2026 года. Код бэкдора переписан с нуля, при сохранении набора команд и форматов ответов предыдущих версий, и теперь использует X25519, ChaCha20 и LZMA; группа также применяет инструменты для расшифровки паролей Chrome и Edge.",
+      "category": "APT",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-25T10:01:01+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "Исследователь Абхинав Агарвал обнаружил три способа обойти аутентификацию клиентских сертификатов в библиотеке TLS wolfSSL. В одном из примеров сервер nginx отклонил сертификат клиента, но принял его следующий запрос, поскольку неудачная первая попытка изменила список доверенных центров сертификации. Все три проблемы исправлены, CVE-идентификаторов для них не присвоено.",
+      "category": "уязвимости",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-25T09:15:38+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "Исследователи из компании Calif сообщили об уязвимости в сертификатах iOS. Ближайший злоумышленник через AirDrop может выдать себя за владельца iPhone и отправить файл, который откроется без нажатия пользователя, даже если телефон принимает файлы только от контактов. Apple исправила ошибку (CVE-2026-114015) в iOS 27.3.1, а в описании обновления упоминался только риск перехвата трафика.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "published": "2026-12-25T06:53:34+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "summary": "Бот-аккаунт Eclipse Adoptium на короткое время, чуть больше четырёх минут, перенаправил ссылку на загрузку Linux-сборки Eclipse Temurin 17 на сторонний веб-хост. Изменённая карточка в маркетплейсе была подписана свежими подписями, которые проходят проверку по ключу подписи проекта. Исследователи обнаружили это через несколько часов после того, как этот ключ и другие CI-данные оказались в утечке.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-25T06:09:38+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "summary": "Исследователи раскрыли детали бэкдора, внедрённого в anacron в Debian, который может запускать заранее выбранную полезную нагрузку с правами root. Изменение появилось в декабре 2025 года и затрагивает версии 2.3-46–2.3-53. О находке сообщил исследователь Google Charlie Schaezlein в списке рассылки oss-security.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-25T05:46:28+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "summary": "NHG Health, медицинская организация Сингапура, сообщила об утечке данных, затронувшей примерно 1,1 миллиона человек. Министр здравоохранения страны указал, что злоумышленники могли использовать инструменты ИИ при проведении атаки.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-24T20:35:45+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "PaperCut предупредила об активной эксплуатации нескольких zero-day уязвимостей в доступных из интернета серверах её ПО для управления печатью NG/MF. По словам компании, атаки носят многоэтапный характер и, по её описанию, сгенерированы с помощью ИИ. PaperCut получила конфиденциальные брифинги от групп исследования угроз и исследовательской лаборатории Anthropic.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-24T16:02:30+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "summary": "Вредоносный скиммер, обнаруженный в прошлом месяце на десятках страниц оплаты американских газет, оказался частью более широкой операции, охватывающей более 300 платёжных страниц в восьми странах. По данным Guardio Labs, эти страницы связаны с порталами оплаты штрафов за парковку, коммунальных услуг, а также налоговых и социальных служб.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-24T14:09:37+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "summary": "Статья представляет собой ежедневную подборку, в которой описан взлом конфиденциальной линии приёма сообщений (tip line) редакции в Signal. Исследователи несколько недель отслеживали время ответов злоумышленников и по нему определили их часовой пояс, а сами злоумышленники, по-видимому, работали в обычном офисном графике. Текст обрывается, поэтому остальные истории из заголовка в описании не раскрыты.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-24T14:06:20+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-114015",
+      "vendor": "",
+      "product": "",
+      "description": "Проблема проверки сертификатов устранена за счёт улучшенной проверки сертификатов. Исправление доступно в HomePod Software 27.3.1, HomeView Software 27.3.1, Safari 27.3.1, iOS 18.7.13 и iPadOS 18.7.13, iOS 27.3.1 и iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2 и watchOS 27.3.1. Злоумышленник, находящийся в привилегированном сетевом положении, может получить возможность перехватывать сетевой трафик.",
+      "severity": "high",
+      "cvss_score": 8.1,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    }
+  ]
+}
