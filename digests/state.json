@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-25T14:18:32.796787+00:00",
+ "last_success": "2026-12-26T11:43:05.740248+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -305,6 +305,13 @@
   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": "2026-12-25",
   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": "2026-12-25",
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": "2026-12-25",
-  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": "2026-12-25"
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": "2026-12-25",
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": "2026-12-26",
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": "2026-12-26",
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": "2026-12-26",
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": "2026-12-26",
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": "2026-12-26",
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": "2026-12-26",
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": "2026-12-26"
  }
 }

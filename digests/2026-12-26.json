@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:43:05+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "The Hacker News",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "summary": "Итальянская платёжная группа Nexi сообщила о несанкционированном доступе к своим системам, в ходе которого злоумышленники похитили данные платёжных транзакций, включая данные банковских карт, у «ограниченного числа» клиентов. Инцидент обнаружен 10 декабря 2026 года. Согласно заголовку статьи, затронуто около 42 000 транзакций, в отдельных случаях похищены CVV-коды.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-26T08:47:44+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "summary": "Австралийский ритейлер Supré сообщил, что более 32 000 клиентов могли лишиться данных своих кредитных карт в результате атаки со скиммером, обнаруженной недавно. По данным ABC News, скиммер присутствовал на странице оформления заказа с 10 ноября по 24 декабря 2026 года. Заголовок статьи указывает, что это был WebRTC-скиммер.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-26T06:46:11+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "Глобальная правоохранительная операция HAECHI-VII, проходившая с июля по ноябрь 2026 года, выявила 5 760 подозреваемых и изъяла около 142 миллионов долларов активов. Операция была направлена на киберфинансовые мошенничества, включая голосовой фишинг и романтические аферы.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-25T22:10:54+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Исследователи Censys описали масштабную кампанию, в которой злоумышленник использовал межсетевой экран сети индонезийского университета как инфраструктуру для атак. Целью были сайты на WordPress, а по заголовку кампания охватила более 351 000 сайтов. Межсетевой экран представляет собой FreeBSD-based OPNsense.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-25T18:28:52+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "summary": "Атакующие использовали ошибку в обработке депозитов криптобиржи Coinbase и похитили её собственные средства. Компания назвала сумму потерь «небольшой» и сообщила, что ошибка уже исправлена. По её словам, доступа к системам и аккаунтам не было, средства клиентов не затронуты.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-25T17:19:21+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "summary": "Adminer выпустил версию 6.3.4, которая устраняет критическую уязвимость. Неаутентифицированный посетитель мог через страницу входа выполнить код на веб-сервере, атака шла через код подключения к PostgreSQL. Мейнтейнер оценил уязвимость в 9.8 из 10, а официальный Docker-образ, по его словам, поставляется с уязвимой версией.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-25T15:53:47+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "summary": "Исследователи Google обнаружили бэкдор, который год назад внедрили в пакеты Anacron для Debian. Он может позволить злоумышленникам с ограниченным доступом к Linux-системе повысить привилегии до root. По заголовку, затронуты также Ubuntu и Kali Linux.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-25T15:21:32+00:00"
+    }
+  ],
+  "vulnerabilities": []
+}
