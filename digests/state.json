@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-26T13:44:47.401953+00:00",
+ "last_success": "2026-12-27T11:49:58.181733+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -312,6 +312,9 @@
   "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": "2026-12-26",
   "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": "2026-12-26",
   "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": "2026-12-26",
-  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": "2026-12-26"
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": "2026-12-26",
+  "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": "2026-12-27",
+  "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": "2026-12-27",
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": "2026-12-27"
  }
 }

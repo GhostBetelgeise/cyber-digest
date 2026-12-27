@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T11:49:58+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Медицинская система Orlando Health (Флорида) подтвердила, что недавние сбои были вызваны кибератакой ARTEX с использованием ИИ. Из-за атаки организация была вынуждена отключить ИТ-системы.",
+      "category": "прочее",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-26T16:49:38+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "summary": "Криптобиржа Coinbase подтвердила, что злоумышленники в первый день Рождества эксплуатировали уязвимость в её платформе и похитили корпоративные средства. Ранее сообщалось о более чем 86 млн долларов подозрительных вывода криптовалюты.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-26T15:32:34+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "summary": "Вышла Kali Linux 2026.4, последнее обновление этого года. В релиз вошли пять новых инструментов для тестирования безопасности, окружение рабочего стола GNOME 51 и многочисленные обновления безопасности. Также улучшена поддержка смарт-часов в Kali NetHunter.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-26T14:31:40+00:00"
+    }
+  ],
+  "vulnerabilities": []
+}
