@@ -1,30 +1,90 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T11:49:58+00:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T14:21:08+00:00",
  "items": [
   {
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "source": "BleepingComputer",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
    "category": "уязвимости",
-   "importance": 5,
+   "importance": 4,
    "tags": [
     "уязвимости"
    ]
   },
   {
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "category": "утечки",
+   "importance": 4,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
    "source": "BleepingComputer",
    "category": "прочее",
-   "importance": 4,
+   "importance": 3,
    "tags": [
     "прочее"
    ]
   },
   {
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 3,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 3,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 3,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
    "source": "BleepingComputer",
    "category": "прочее",
    "importance": 2,

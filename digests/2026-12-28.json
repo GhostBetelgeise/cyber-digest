@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:21:08+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "summary": "Microsoft Teams теперь позволяет администраторам изменять список расширений файлов, которые обычно связаны с угрозами безопасности, чтобы подстроить его под требования компании. Это функция управления политиками безопасности, а не сообщение об уязвимости или атаке.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-28T13:28:56+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "summary": "Издательство Springer Nature отключило часть систем и цифровых платформ, пока расследует кибератаку, которую обнаружили в канун Рождества. Источник сообщает о факте атаки и временной недоступности сервисов.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-28T12:23:41+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "summary": "Исследователь обнаружил критическую уязвимость в системе сетевого мониторинга Cacti, которая позволяет создать постоянную учётную запись администратора без входа в систему. Обход работает только в конфигурациях, где nginx передаёт запросы в PHP-FPM без предварительной проверки существования файла. Согласно описанию в GitHub-репозитории проекта, затронуты версии с 1.2.0 по 1.2.31.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T05:46:55+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "Неизвестный злоумышленник получил доступ к ограниченному числу временных облачных песочниц Vibe компании Mistral AI в начале ноября. Согласно письму компании клиентам, в затронутых песочницах могли находиться исходный код из репозиториев GitHub и загруженные в Vibe файлы. Вопрос раскрытия кода и секретов клиентов остаётся нерешённым.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T04:34:56+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "В Apache ActiveMQ Classic обнаружена критическая уязвимость, которая позволяет неаутентифицированному злоумышленнику выполнить код на брокерах с включённым и доступным WebSocket-коннектором. Исправленные версии 5.19.13 и 6.4.1 вышли до публикации информации об уязвимости. Одновременно Apache опубликовала 11 advisories для пакетов провайдеров Apache Airflow.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T04:16:20+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Исследователь опубликовал цепочку эксплойтов с рабочим PoC-кодом, которая позволяет атакующим выполнять код на серверах HaloPSA без входа в систему. Платформа используется провайдерами управляемых ИT-услуг (MSP) и ИТ-командами для тикетов, биллинга и работы с клиентами. Halo отключила всю размещённую платформу PSA.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T03:49:24+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Специально созданный текстовый файл может выполнить команды операционной системы с правами пользователя, который открыл его в уязвимой версии терминального Vim. Строгая настройка modeline не препятствует атаке. Уязвимость исправлена в патче 9.2.1608.",
+      "category": "уязвимости",
+      "importance": 3,
+      "cves": [
+        "CVE-2026-160591"
+      ],
+      "published": "2026-12-28T03:04:29+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "summary": "Vodafone подтвердила утечку данных, затронувшую менее 25 000 клиентов в Великобритании. Под угрозой могли оказаться персональные данные, банковские реквизиты и частичная информация о платёжных картах.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-27T16:40:59+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "summary": "Канадский телекоммуникационный гигант Rogers Communications предупреждает клиентов об утечке данных. Злоумышленники получили доступ к внутренней системе, содержащей информацию о клientах. Согласно заголовку, под угрозой оказались клиенты интернет-услуг и телевидения.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-27T15:37:46+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-160591",
+      "vendor": "",
+      "product": "",
+      "description": "Vim — это открытый текстовый редактор с интерфейсом командной строки. До версии 9.2.1608 код клавиши (t_xx или имя <key>) можно было задать через modeline или в песочнице даже при включённой опции 'modelinestrict', поэтому специально подготовленный файл мог превратить ответы, которые терминал отправляет самостоятельно, в нажатия клавиш и выполнять команды при открытии файла.",
+      "severity": "high",
+      "cvss_score": 8.5,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    }
+  ]
+}
