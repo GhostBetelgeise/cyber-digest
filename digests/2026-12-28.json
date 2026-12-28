@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T14:21:08+00:00",
+  "generated_at": "2026-12-28T17:15:41+00:00",
   "warnings": [],
   "items": [
     {
@@ -95,6 +95,76 @@
       "importance": 3,
       "cves": [],
       "published": "2026-12-27T15:37:46+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "summary": "Исследователи Broadcom раскрыли кампанию неизвестного злоумышленника, который в период с 10 по 16 октября 2026 года пытался атаковать инфраструктуру искусственного интеллекта с целью кражи учетных данных и компрометации облачных аккаунтов. Согласно заголовку, атакующий похитил мастер-ключ LiteLLM и создал виртуальный ключ с бюджетом в 1 миллион долларов.",
+      "category": "APT",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T16:27:40+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "summary": "Неизвестные злоумышленники за два часа опубликовали на PyPI девять вредоносных версий Python-библиотеки adalflow (версии 1.1.5–1.1.13) 24 декабря 2026 года, как сообщила StepSecurity. Бэкдоризированные версии запускают стилер учётных данных, который нацелен на ключи API систем ИИ, облачные учётные данные и SSH. Согласно заголовку, стилер способен сохраняться даже после удаления пакета.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T16:09:24+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "summary": "Исследователи SafeDep описали кампанию CryRaster, в рамках которой три, на первый взгляд безобидных, npm-пакета распространяют RAT CryBound для Windows. Вредоносный комплект разделён между пакетами, поэтому ни один из них не запускает атаку самостоятельно. Согласно заголовку, установщик размером 64 МБ спрятан в SVG-логотипе одного из пакетов. Пакеты удалены из npm.",
+      "category": "вредоносное ПО",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-28T16:04:50+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "summary": "Google внедряет защитные механизмы в последние модели Gemini, чтобы не допустить их использования для взлома широко применяемых криптографических схем. Компания обновила политику запрещённого использования генеративного ИИ, явно запретив применение своих моделей для взлома или снижения уровня безопасности. Аналогичные меры ранее приняли Anthropic и OpenAI.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-28T15:47:05+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "summary": "Парижская компания Mistral AI уведомила клиентов о взломе: злоумышленники получили доступ к их песочницам Vibe в начале ноября. Компания просит пользователей сменить учетные данные.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-28T15:45:22+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "summary": "Anthropic отключила механизм фингерпринтинга устройств в десктопном приложении Claude для Windows и macOS. Это произошло после того, как исследователь обнаружил обширный модуль сбора данных Umber Finch и вызвало критику в связи с конфиденциальностью.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-28T15:23:54+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "summary": "Microsoft предупредила клиентов, что с конца января 2027 года начнёт отключать базовую аутентификацию (basic authentication) для SMTP в Exchange Online по умолчанию. Сообщение взято из статьи BleepingComputer, текст которой в предоставленном фрагменте обрезан.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-28T14:39:18+00:00"
     }
   ],
   "vulnerabilities": [

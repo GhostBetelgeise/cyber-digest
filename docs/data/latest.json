@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T14:21:08+00:00",
+ "generated_at": "2026-12-28T17:15:41+00:00",
  "items": [
   {
    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -40,6 +40,26 @@
    "importance": 4,
    "tags": [
     "уязвимости"
+   ]
+  },
+  {
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "source": "The Hacker News",
+   "category": "APT",
+   "importance": 4,
+   "tags": [
+    "APT"
+   ]
+  },
+  {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 4,
+   "tags": [
+    "вредоносное ПО"
    ]
   },
   {
@@ -83,13 +103,23 @@
    ]
   },
   {
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 2,
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "source": "The Hacker News",
+   "category": "вредоносное ПО",
+   "importance": 3,
    "tags": [
-    "прочее"
+    "вредоносное ПО"
+   ]
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 3,
+   "tags": [
+    "утечки"
    ]
   }
  ]

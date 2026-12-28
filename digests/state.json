@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-28T14:21:08.526183+00:00",
+ "last_success": "2026-12-28T17:15:41.282441+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -324,6 +324,13 @@
   "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": "2026-12-28",
   "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": "2026-12-28",
   "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": "2026-12-28",
-  "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": "2026-12-28"
+  "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": "2026-12-28",
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": "2026-12-28",
+  "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html": "2026-12-28",
+  "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html": "2026-12-28",
+  "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html": "2026-12-28",
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": "2026-12-28",
+  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": "2026-12-28",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": "2026-12-28"
  }
 }
