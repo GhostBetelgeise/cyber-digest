@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:34:15+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "The Hacker News",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "summary": "Исследователи Ikotas Labs продемонстрировали уязвимость в ядре Linux под названием BunkerBuster (CVE-2026-157642). Она позволяет трафику из публичного интернета по IPv6 достигать SSH-сервиса, который заблокирован межсетевым экраном сервера. Для исправления уязвимости требуется отдельный патч, поскольку он не связан с ранее устраненным в этом месяце обходом IPv6-файрвола.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2026-157642"
+      ],
+      "published": "2026-12-29T12:46:39+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "summary": "Для Livewire, фреймворка для Laravel, выпущены исправления критической уязвимости, которая при успешной эксплуатации может привести к удаленному выполнению кода. Атакующий может действовать без аутентификации. Уязвимость связана с использованием непроверенных внешних данных и имеет идентификатор GHSA-cj62-77f8-5j8p, но не CVE.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T12:31:15+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "summary": "Red Hat отключила сообщество-хаб Ansible Galaxy на время расследования инцидента безопасности. О взломе сообщила кибербезопасная компания Lava на выходных. Статья опубликована BleepingComputer.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-29T12:28:42+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "summary": "Статья описывает агентные атаки, при которых злоумышленники передают всю интрузию программному обеспечению. Агентные наступательные фреймворки получают от ИИ-агентов цель и набор обычных инструментов взлома. Агенты сканируют, пробуют, анализируют результаты и повторяют попытки круглосуточно, а планировщик распределяет между ними задачи.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-29T12:15:11+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "summary": "CISA добавила в каталог известных эксплуатируемых уязвимостей (KEV) три уязвимости: в Six Apart Movable Type, в устройствах SonicWall Secure Mobile Access 1000 (SMA 1000) и в Rocket Software Rocket Terminal Emulator. Решение основано на данных об активной эксплуатации этих уязвимостей атаками.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T12:03:05+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "summary": "Microsoft сообщает, что пользователи iPhone, обновившиеся до iOS 27, по-прежнему могут открывать вредоносные сайты, которые ИТ-команды заблокировали с помощью Web Protection в Microsoft Defender for Endpoint. Проблема касается работы защиты от вредоносных веб-ресурсов на этих устройствах.",
+      "category": "уязвимости",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-29T10:56:50+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "summary": "CISA подтвердила, что недавно исправленная уязвимость обхода аутентификации в продуктах SonicWall уже используется в атаках. Федеральным ведомствам США приказано защитить свои системы до четверга.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-29T09:16:32+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "summary": "Citrix предупредила клиентов, что злоумышленники взломали облачный сервис Endpoint Management в канун Рождества и похитили чувствительные данные, включая учетные данные и API-ключи. Компания призывает клиентов сменить API-ключи и токены доступа.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T08:14:58+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "summary": "Уязвимость CVE-2026-81735 (CVSS 10.0) в ByteDance UI-TARS, открытом AI-агенте, уже активно эксплуатируется злоумышленниками. Она связана с отсутствием аутентификации для критической функции и позволяет выполнять произвольные команды от имени пользователя, запустившего сервер. По данным заголовка, исправление в трех npm-пакетах до сих пор не выпущено.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "published": "2026-12-29T07:50:25+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "summary": "Компания Halo подтвердила ограниченную эксплуатацию критической уязвимости нулевого дня в платформе автоматизации профессиональных услуг HaloPSA, опубликованной накануне. Атаки зафиксированы на некоторых непропатченных self-hosted инсталляциях. Облачные (hosted) экземпляры, по словам компании, уже исправлены и не показывают признаков эксплуатации.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-29T04:18:04+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "summary": "Некоммерческий VPN Lantern, предназначенный для обхода цензуры, продолжает подписывать Android-приложение на собственном канале загрузки ключом, раскрытым в результате взлома. Тестовая сборка, выпущенная в воскресенье, всё ещё несёт эту подпись, что подтвердила проверка The Hacker News. Публичных доказательств использования ключа для выпуска поддельного обновления нет.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T04:07:44+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "summary": "Злоумышленник проник в облачный сервис Citrix Endpoint Management (CEM), который используется для управления устройствами сотрудников, и скопировал данные клиентов в прошлый четверг, сообщила компания в понедельник. Утечка затронула часть клиентов, но Citrix рекомендует всем клиентам сменить все учетные данные, настроенные через сервис, в том числе тем организациям, с которыми компания не связывалась.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T03:48:40+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "summary": "PaperCut выпустила срочные обновления для ПО управления печатью NG и MF (версии 26.0.8 и 25.0.15), которые устраняют семь уязвимостей, две из них критичные. Злоумышленники объединяли до четырёх уязвимостей, чтобы выполнять код удалённо на серверах, доступных из интернета. Компания знает о небольшом количестве целевых атак.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-29T03:36:54+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "summary": "Статья описывает сценарий, в котором атакующий направляет ИИ на цель, и кампания идёт без участия человека: система находит открытый VPN-шлюз, пробует эксплойт, при неудаче автоматически переписывает его и повторяет попытку, а через двадцать минут оказывается внутри сети. Защитники пока используют ИИ в основном как агентов, которые выполняют отдельные задачи, например суммируют рекомендацию, пишут правило обнаружения или ищут хэш.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2026-12-29T03:18:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "summary": "Злоумышленники взломали Ansible Galaxy, публичный реестр, где команды скачивают общий код автоматизации, и загрузили туда коллекции, рассчитанные на выполнение на серверах реестра для кражи учётных данных. По данным StepSecurity, последняя из загруженных коллекций запрашивает базу Galaxy и извлекает OAuth-токены GitHub пользователей, которые создаются при входе в Galaxy через аккаунт GitHub.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T03:17:05+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "summary": "Проект mailcow предупредил о реальных атаках, которые используют уязвимость в SOGo, веб-почте и календаре, включенных по умолчанию. Баг позволяет любому без входа в систему читать файлы внутри контейнера SOGo. По словам проекта, информация из этих файлов может дать доступ к каждому почтовому ящику на сервере.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-29T03:01:25+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "summary": "Цифровое агентство Японии сообщило об инциденте кибербезопасности: неизвестные получили несанкционированный доступ к государственным прикладным системам. По данным агентства, могли быть раскрыты данные примерно 300 000 человек. В связи с инцидентом приостановлена работа некоторых онлайн-сервисов портала My Number.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T22:51:08+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "summary": "Blackboard подтвердила, что отключила свой сервис Learning Management System (LMS) после инцидента безопасности, который затронул окружения некоторых клиентов. Из-за этого произошёл глобальный сбой работы LMS.",
+      "category": "прочее",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-28T21:37:41+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "summary": "Злоумышленники эксплуатируют критическую уязвимость в непропатченных self-hosted платформах HaloPSA, которые используют IT-провайдеры услуг. Эксплуатация началась после того, как код эксплойта стал публично доступен. Компания HaloPSA призывает пользователей self-hosted версии отключить свои системы от сети.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [],
+      "published": "2026-12-28T19:59:35+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "summary": "Еженедельная подборка The Hacker News охватывает несколько событий: 0-day для iPhone, Halo2Shell, нецензурированные ИИ-модели, взлом W3C и эксплуатацию уязвимости Coinbase. В тексте описано, что кто-то изучал почту совета директоров в поисках банковских реквизитов, а также что взлом, затронувший базы данных клиентов, начался с инструмента для мониторинга сборок ПО, которым пользуются разработчики.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-28T17:00:39+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "description": "Интерфейс управления REST API устройств SonicWall SMA 1000 Series с прошивкой версии 12.4.x содержит уязвимость обхода аутентификации. Удалённый неаутентифицированный злоумышленник, имеющий доступ к интерфейсу управления, может читать конфигурацию устройства, в том числе изменять параметры, влияющие на безопасность. На устройствах, где доступен SSH, злоумышленник может получить контроль над базовой операционной системой.",
+      "severity": "critical",
+      "cvss_score": 9.8,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-31.",
+      "advisory_urls": [
+        "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "description": "Movable Type содержит уязвимость внедрения кода, которая может позволить удалённому неаутентифицированному злоумышленнику выполнить произвольный код на Perl.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-31.",
+      "advisory_urls": [
+        "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+        "https://movabletype.org/news/2026/12/mt-933-released.html"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web) позволяет удаленному неаутентифицированному злоумышленнику устанавливать TCP-соединения через WebSocket с любыми адресами, доступными уязвимому приложению RTE Web. Злоумышленник может перечислять и подключаться по TCP к недоступным в противном случае сетям и хостам. Уязвимы все версии RTE Web 10.*.",
+      "severity": "medium",
+      "cvss_score": 6.9,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2026-12-31.",
+      "advisory_urls": [
+        "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-81735",
+      "vendor": "",
+      "product": "",
+      "description": "В startServer.ts пакета mcp-http-server проекта UI-TARS-desktop адрес прослушивания по умолчанию был '::' при отсутствии заданного хоста, из-за чего транспорты MCP (Streamable HTTP и SSE) привязывались ко всем сетевым интерфейсам, а промежуточное ПО аутентификации было необязательным, так как применялось только при передаче вызывающей стороной; точки входа @agent-infra/mcp-server-commands и @agent-infra/mcp-server-filesystem вызывают startSseAndStreamableHttpMcpServer только с хостом и портом, без middleware, поэтому ни один из серверов не требовал учетных данных.",
+      "severity": "critical",
+      "cvss_score": 10.0,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    },
+    {
+      "cve_id": "CVE-2026-157642",
+      "vendor": "",
+      "product": "",
+      "description": "В ядре Linux устранена уязвимость: nf_ct_frag6_reasm() в netfilter (nf_conntrack_reasm) сбрасывает транспортный заголовок на заголовок фрагмента, что приводит к путанице в стеке, если перед заголовком фрагмента присутствует заголовок расширения IPv6. Исправление отказывается от использования транспортного заголовка при обработке фрагментов и корректирует его после удаления frag_hdr при сборке, если он был установлен.",
+      "severity": "unknown",
+      "cvss_score": null,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    }
+  ]
+}

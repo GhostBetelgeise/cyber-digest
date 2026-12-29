@@ -1,10 +1,70 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T17:15:41+00:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T13:34:15+00:00",
  "items": [
   {
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "category": "уязвимости",
+   "importance": 5,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
    "source": "The Hacker News",
    "category": "уязвимости",
    "importance": 4,
@@ -13,8 +73,38 @@
    ]
   },
   {
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "source": "The Hacker News",
+   "category": "уязвимости",
+   "importance": 4,
+   "tags": [
+    "уязвимости"
+   ]
+  },
+  {
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 4,
+   "tags": [
+    "утечки"
+   ]
+  },
+  {
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
    "source": "The Hacker News",
    "category": "утечки",
    "importance": 4,
@@ -23,101 +113,11 @@
    ]
   },
   {
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
    "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 4,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-   "source": "The Hacker News",
-   "category": "APT",
-   "importance": 4,
-   "tags": [
-    "APT"
-   ]
-  },
-  {
-   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 3,
-   "tags": [
-    "прочее"
-   ]
-  },
-  {
-   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-   "source": "The Hacker News",
-   "category": "уязвимости",
-   "importance": 3,
-   "tags": [
-    "уязвимости"
-   ]
-  },
-  {
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "source": "BleepingComputer",
    "category": "утечки",
-   "importance": 3,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 3,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-   "source": "The Hacker News",
-   "category": "вредоносное ПО",
-   "importance": 3,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 3,
+   "importance": 4,
    "tags": [
     "утечки"
    ]

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-28T17:15:41.282441+00:00",
+ "last_success": "2026-12-29T13:34:15.417358+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -331,6 +331,26 @@
   "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html": "2026-12-28",
   "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": "2026-12-28",
   "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": "2026-12-28",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": "2026-12-28"
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": "2026-12-28",
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": "2026-12-29",
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": "2026-12-29",
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html": "2026-12-29",
+  "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": "2026-12-29",
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": "2026-12-29"
  }
 }
