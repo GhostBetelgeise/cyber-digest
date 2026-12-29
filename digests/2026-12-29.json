@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T13:34:15+00:00",
+  "generated_at": "2026-12-29T15:27:27+00:00",
   "warnings": [],
   "items": [
     {
@@ -207,6 +207,26 @@
       "importance": 3,
       "cves": [],
       "published": "2026-12-28T17:00:39+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "summary": "Google сообщила об инциденте безопасности: злоумышленник взломал облачную тестовую среду и похитил код двух моделей искусственного интеллекта Gemini. Статья обрывается, поэтому подробности атаки в распоряжении не полностью.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T15:00:16+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "summary": "Anthropic подтвердила, что удалила из Claude Desktop механизм снятия отпечатка устройства (device fingerprinting). Компания также удаляет все данные, собранные в ходе этого теста. По заголовку, скрытый сборщик данных Claude Code использовался менее чем у 10% пользователей.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-29T14:43:10+00:00"
     }
   ],
   "vulnerabilities": [
