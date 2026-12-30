@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T12:52:18+00:00",
+  "generated_at": "2026-12-30T14:43:02+00:00",
   "warnings": [],
   "items": [
     {
@@ -137,6 +137,26 @@
       "importance": 3,
       "cves": [],
       "published": "2026-12-29T16:07:53+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "summary": "Apache Software Foundation (ASF) раскрыл факт взлома: в начале декабря злоумышленники получили доступ к внутренним системам и резервным копиям. В ответ организация сбросила учетные данные.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-30T13:58:29+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "summary": "Статья анонсирует вебинар BleepingComputer и Nord Security. Атакующим не всегда нужно красть пароли, чтобы скомпрометировать корпоративные учетные записи. Вебинар посвящен атакам через браузер и слепым зонам безопасности, которые они выявляют.",
+      "category": "прочее",
+      "importance": 1,
+      "cves": [],
+      "published": "2026-12-30T13:10:18+00:00"
     }
   ],
   "vulnerabilities": [

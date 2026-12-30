@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-30T12:52:18.988750+00:00",
+ "last_success": "2026-12-30T14:43:02.019752+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -366,6 +366,8 @@
   "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": "2026-12-30",
   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": "2026-12-30",
   "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html": "2026-12-30",
-  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": "2026-12-30"
+  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/": "2026-12-30"
  }
 }
