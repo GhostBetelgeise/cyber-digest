@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-29T15:27:27.657342+00:00",
+ "last_success": "2026-12-30T12:52:18.988750+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -353,6 +353,19 @@
   "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": "2026-12-29",
   "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": "2026-12-29",
   "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/": "2026-12-29",
-  "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/": "2026-12-29"
+  "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/": "2026-12-29",
+  "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/": "2026-12-30",
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": "2026-12-30",
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html": "2026-12-30",
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": "2026-12-30",
+  "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": "2026-12-30",
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": "2026-12-30",
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html": "2026-12-30",
+  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": "2026-12-30"
  }
 }

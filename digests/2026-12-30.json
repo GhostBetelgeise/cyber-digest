@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T12:52:18+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "summary": "В GNU C Library (glibc) обнаружена 26-летняя уязвимость локального повышения привилегий. Она позволяет локальному злоумышленнику без привилегий получить root в конфигурациях по умолчанию в основных дистрибутивах Linux.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-30T12:51:52+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "summary": "Исследователи Jamf Threat Labs обнаружили новый инфостилер для macOS под названием RPG Stealer, который маскируется под средство обновления Google Chrome. Вредонос способен похищать пароли из браузеров, данные криптокошельков и учетные данные инструментов ИИ для написания кода, включая Claude Code и Codex.",
+      "category": "вредоносное ПО",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-30T11:42:48+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "summary": "Биржа Coinbase заявила, что злоумышленники, причастные к инциденту с кражей криптовалюты в день Рождества, не похитили средства клиентов. Сообщение касается публичного заявления компании о последствиях инцидента.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-30T09:16:32+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "summary": "В Linux-ядре обнаружена 12-летняя уязвимость, получившая название BunkerBuster. Удалённый злоумышленник может обойти host-based правила IPv6-файрвола и получить доступ к внутренним или ограниченным сетевым сервисам, например SSH, даже если файрвол явно блокирует внешний доступ.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-30T08:14:11+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "summary": "Активная кампания заражает iPhone вредоносом-стилером P7, который в конце декабря 2026 года затронул тысячи устройств в более чем 90 странах и территориях. Стилер крадет пароли, данные криптовалютных кошельков и сообщения WeChat и передает их на серверы управления. Адреса C2-серверов скрыты в украденных изображениях известных логотипов.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-30T07:57:59+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "summary": "CISA добавила четыре уязвимости в Teclib GLPI, плагины GLPI, CAREL boss supervisors и Nu.Validator в каталог Known Exploited Vulnerabilities, указав на доказательства их активной эксплуатации. Согласно заголовку, эти уязвимости связаны со взломом W3C. Среди них упоминается CVE-2020-15175 с CVSS 7.4.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [
+        "CVE-2020-15175"
+      ],
+      "published": "2026-12-30T05:18:45+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "summary": "Злоумышленник получил доступ к некоторым внутренним системам Apache Software Foundation, резервным копиям и хранящимся там учётным данным, как сообщил фонд в уведомлении о безопасности. Точкой входа стала публичная демо-версия Apache Syncope, ПО для управления идентификацией самого фонда. Вторжение было обнаружено 8 декабря, а демо выдавало посетителям учётные данные администратора.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-30T02:38:42+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "summary": "PaperCut выпустила экстренные обновления безопасности для своего ПО управления печатью NG и MF, которые устраняют семь уязвимостей. Часть из них уже использовалась в атаках на серверы, доступные из интернета, в рамках атак нулевого дня.",
+      "category": "уязвимости",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T20:36:45+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "summary": "В UI-TARS, открытом AI-агенте проекта ByteDance, обнаружена критическая уязвимость CVE-2026-81735. Она уже используется в атаках для выполнения команд без аутентификации.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "published": "2026-12-29T19:17:32+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "summary": "Штат Вайоминг объявил чрезвычайное положение в понедельник после серии кибератак. Самая последняя из них затронула государственные системы в текущем месяце.",
+      "category": "прочее",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T16:32:43+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google сообщила, что неизвестный злоумышленник, используя уязвимость, связанную с учетными данными сотрудника, взломал тестовую среду и похитил копии кода моделей Gemini 4 Hydrogen и Carbon. Вторжение произошло 24–25 декабря 2026 года и было направлено на отдельную облачную тестовую среду, где размещались модели Gemini.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-29T16:11:48+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "summary": "Anthropic заявила, что удалила «навязчивый модуль», тайно добавленный в десктопное приложение Claude, и прекратила «тест предотвращения мошенничества», который проводился на менее чем 10% аккаунтов Free, Pro, Max и Ultra. Компания также планирует удалить похожий код из приложений для Android и iOS.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-29T16:11:45+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "summary": "Клиенты немецкого хостинг-провайдера netcup должны выключить и снова включить свои виртуальные серверы, чтобы установить исправление для уязвимости высокой степени опасности в QEMU. Уязвимость позволяет атакующему с правами администратора внутри виртуальной машины выполнить код на хост-машине. Перезагрузка изнутри сервера не считается достаточной.",
+      "category": "уязвимости",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-29T16:07:53+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "description": "Nu Html Checker (vnu), который проверяет соответствие HTML, CSS и SVG-документов, до версии 26.12.22 в веб-развёртываниях, использующих nu.validator.servlet.Main, vnu.war или Docker-образ, принимал недоверенные адреса схем через параметры запроса schema и preset. Checker загружал и компилировал указанные схемы; при обработке Schematron-схем со встроенным Saxon 9.1 неаутентифицированный удалённый злоумышленник мог выполнять команды с привилегиями сервисной учётной записи checker либо читать локальные файлы, доступные этой учётной записи.",
+      "severity": "critical",
+      "cvss_score": 9.8,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2027-01-01.",
+      "advisory_urls": [
+        "https://github.com/validator/validator/releases/tag/26.12.22",
+        "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+        "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1"
+      ]
+    },
+    {
+      "cve_id": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "description": "В GLPI до версии 9.5.2 конечная точка `pluginimage.send.php` позволяет пользователю указать изображение из плагина, а специально сформированные параметры могут привести к удалению файла .htaccess из каталога files. В результате любой пользователь может читать все файлы и папки в «/files/», включая пользовательские сессии, логи и другую конфиденциальную информацию, что позволяет злоумышленнику получить токен сессии администратора и аутентифицироваться от его имени; проблема исправлена в версии 9.5.2.",
+      "severity": "critical",
+      "cvss_score": 9.1,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2027-01-01.",
+      "advisory_urls": [
+        "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+        "https://www.glpi-project.org/en/glpi-9-5-2",
+        "https://github.com/glpi-project/glpi/security"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "description": "GenericObject — плагин для GLPI, который позволяет пользователям определять и управлять пользовательскими типами активов. В версиях с 2.12.0 по 2.14.14 плагин встраивает название пользовательского типа объекта в генерируемый PHP-код локализации без должной безопасной обработки как данных; аутентифицированный пользователь с правом на изменение типов объектов может внедрить PHP-код, который будет выполнен на сервере. Внедрение происходит при генерации файла локализации после переименования пользовательского типа. Проблема исправлена в версии 2.14.15.",
+      "severity": "high",
+      "cvss_score": 8.9,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2027-01-01.",
+      "advisory_urls": [
+        "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+        "https://github.com/pluginsGLPI/genericobject/commit/0da1bdac3a087d1562863936b8886f4bcaea51c6"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "description": "CAREL boss supervisors содержат уязвимость использования слабых учетных данных, которая позволяет удаленному злоумышленнику с доступом к веб-интерфейсу управления использовать предсказуемые учетные данные встроенной привилегированной учетной записи. Успешная эксплуатация может предоставить административный доступ, раскрыть данные supervision и позволить изменять такие настройки, как уставки, расписания и аварийные сигналы, что потенциально может нарушить работу систем supervision холодильного оборудования и HVAC.",
+      "severity": "unknown",
+      "cvss_score": null,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-29",
+      "due_date": "2027-01-01",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2027-01-01.",
+      "advisory_urls": [
+        "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-81735",
+      "vendor": "",
+      "product": "",
+      "description": "Файл startServer.ts в пакете mcp-http-server проекта UI-TARS-desktop по умолчанию использовал адрес прослушивания '::', если хост не был указан, из-за чего startSseAndStreamableHttpMcpServer привязывал транспорты Streamable HTTP и SSE для MCP ко всем сетевым интерфейсам, а промежуточное ПО аутентификации было необязательным (применялось только при передаче его вызывающей стороной). Точки входа @agent-infra/mcp-server-commands и @agent-infra/mcp-server-filesystem вызывают startSseAndStreamableHttpMcpServer только с host и port и не передают middleware, поэтому ни один из серверов не требовал учетных данных.",
+      "severity": "critical",
+      "cvss_score": 10.0,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Сведения об исправлении пока не опубликованы.",
+      "advisory_urls": []
+    }
+  ]
+}
