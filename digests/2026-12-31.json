@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T13:09:13+00:00",
+  "generated_at": "2026-12-31T14:54:11+00:00",
   "warnings": [],
   "items": [
     {
@@ -139,6 +139,16 @@
         "CVE-2026-162355"
       ],
       "published": "2026-12-30T15:07:26+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "summary": "Компания Zoho подтвердила утечку данных после того, как злоумышленники через социальную инженерию получили доступ к рабочим учётным записям двух сотрудников. Это событие относится к инцидентам с утечкой данных.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-31T14:45:30+00:00"
     }
   ],
   "vulnerabilities": [

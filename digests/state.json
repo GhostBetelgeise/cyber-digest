@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-31T13:09:13.671283+00:00",
+ "last_success": "2026-12-31T14:54:11.906300+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -381,6 +381,7 @@
   "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/": "2026-12-31",
   "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/": "2026-12-31",
   "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html": "2026-12-31",
-  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": "2026-12-31"
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": "2026-12-31",
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": "2026-12-31"
  }
 }

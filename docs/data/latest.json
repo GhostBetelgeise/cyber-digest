@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T13:09:13+00:00",
+ "generated_at": "2026-12-31T14:54:11+00:00",
  "items": [
   {
    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -113,13 +113,13 @@
    ]
   },
   {
-   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-   "source": "The Hacker News",
-   "category": "прочее",
-   "importance": 2,
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "category": "утечки",
+   "importance": 3,
    "tags": [
-    "прочее"
+    "утечки"
    ]
   }
  ]
