@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-30T14:43:02.019752+00:00",
+ "last_success": "2026-12-31T13:09:13.671283+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -368,6 +368,19 @@
   "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html": "2026-12-30",
   "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": "2026-12-30",
   "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/": "2026-12-30",
-  "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/": "2026-12-30"
+  "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/": "2026-12-30",
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": "2026-12-31",
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": "2026-12-31",
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": "2026-12-31",
+  "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html": "2026-12-31",
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": "2026-12-31",
+  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html": "2026-12-31",
+  "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": "2026-12-31",
+  "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": "2026-12-31",
+  "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": "2026-12-31",
+  "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/": "2026-12-31",
+  "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/": "2026-12-31",
+  "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html": "2026-12-31",
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": "2026-12-31"
  }
 }
