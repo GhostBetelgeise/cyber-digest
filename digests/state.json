@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2026-12-31T14:54:11.906300+00:00",
+ "last_success": "2027-01-01T13:41:34.701108+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -382,6 +382,18 @@
   "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/": "2026-12-31",
   "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html": "2026-12-31",
   "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": "2026-12-31",
-  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": "2026-12-31"
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": "2026-12-31",
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/": "2027-01-01",
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html": "2027-01-01",
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": "2027-01-01",
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": "2027-01-01",
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": "2027-01-01",
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": "2027-01-01",
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": "2027-01-01",
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": "2027-01-01",
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": "2027-01-01",
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": "2027-01-01",
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": "2027-01-01",
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": "2027-01-01"
  }
 }

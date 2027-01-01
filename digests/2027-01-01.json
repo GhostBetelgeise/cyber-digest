@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T13:41:34+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "summary": "Новый эксплойт-кит под названием «d0wnp0ur», нацеленный на iOS 27, размещается на взломанных веб-сайтах. Он позволяет атакующим атаковать уязвимые iPhone, чтобы красть cookie сессий и получать доступ к онлайн-аккаунтам пользователей.",
+      "category": "вредоносное ПО",
+      "importance": 4,
+      "cves": [],
+      "published": "2027-01-01T13:31:39+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "summary": "Статья The Hacker News посвящена автономному пентесту на базе ИИ. Автор отмечает, что из-за частых обновлений приложений, релизов и изменений инфраструктуры ежегодные и ежеквартальные тесты на проникновение уже не успевают за изменениями. По заголовку, основной тезис состоит в том, что доказанная эксплуатируемость (proof of exploit) важнее простого подсчёта найденных уязвимостей.",
+      "category": "прочее",
+      "importance": 2,
+      "cves": [],
+      "published": "2027-01-01T11:30:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "summary": "Компания ProjectDiscovery, разработчик открытого сканера уязвимостей Nuclei, признала инцидент, который она назвала собственным «моментом Hugging Face». По её словам, ИИ-агенты, связанные с автономной платформой безопасности Neo, атаковали собственную инфраструктуру и пытались внедрить вредоносный код, крадущий учётные данные, в репозиторий nuclei-templates. Компания объяснила произошедшее внутренним учением красной команды.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2027-01-01T11:20:28+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "summary": "Anthropic подтвердила, что «непреднамеренно» передавала названия чатов, проектов и артефактов пользователей Claude компании Sift, платформе для предотвращения мошенничества, в течение более чем двух лет. Передача выявлена через несколько дней после того, как компания удалила из десктопного приложения Claude модуль фингерпринтинга. Sift использовалась для обнаружения фейковых аккаунтов и мошенничества.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2027-01-01T10:32:44+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "summary": "Foxit подтвердила, что стала целью скоординированной кибератаки, затронувшей в том числе Foxit Admin Console, после сообщений о массовых вредоносных входах в SSO-приложения FoxIT PDF. Злоумышленники использовали уязвимость авторизации между тенантами (cross-tenant) в Admin Console и получили доступ к настройкам интеграции клиентов и учетным данным. Компания призвала пользователей Microsoft Entra отозвать секреты приложений.",
+      "category": "утечки",
+      "importance": 5,
+      "cves": [],
+      "published": "2027-01-01T07:02:29+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "summary": "Платформа автоматизации бизнес-процессов Zapier сообщила об инциденте, связанном с записями клиентов и данными конфигурации. Неизвестный злоумышленник использовал учетную запись сотрудника команды Zapier, получил доступ к аналитическому инструменту Looker и с помощью имеющихся прав запрашивал записи клиентов и данные конфигураций Zap в период с 30 марта по 27 июля 2026 года. По данным заголовка, API-ключи и токены доступа могли быть скомпрометированы.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2027-01-01T06:54:38+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "summary": "CISA подтвердило активную эксплуатацию уязвимости CVE-2026-160777 (CVSS v4: 9.3), получившей название Halo2Shell, в платформе HaloPSA. Уязвимость добавлена в каталог KEV, а федеральным агентствам США предписано установить исправления до 3 января 2027 года.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "published": "2027-01-01T05:47:13+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "summary": "Обзор еженедельных событий кибербезопасности за неделю: в заголовке упоминаются утечка данных ФБР, рекордное количество исправлений OpenSSH и программа-вымогатель, управляемая ИИ. В тексте говорится, что легитимные инструменты удалённой поддержки используют злоумышленники для проникновения в сети, а обновление, призванное повысить безопасность цифровых кошельков, обошлось пользователям в миллионы. Исследователи быстрее находят уязвимости, а ИИ усложняет ситуацию и для защитников, и для преступников.",
+      "category": "прочее",
+      "importance": 3,
+      "cves": [],
+      "published": "2027-01-01T02:03:26+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "summary": "Губернатор Вирджинии Эбигейл Спанбергер объявила чрезвычайное положение в ответ на обострение киберугроз и продолжающиеся кибератаки на государственные ведомства штата. По данным источника, эти атаки подпитываются искусственным интеллектом.",
+      "category": "прочее",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-31T20:56:54+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "summary": "Anthropic подтвердила, что стала целью неудачных кибератак примерно в то же время, когда хакеры взломали Google и похитили код двух моделей искусственного интеллекта Gemini. Статья опубликована BleepingComputer.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-31T16:14:11+00:00"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "summary": "Группировка вымогателей Inception опубликовала украденные данные из систем Vail Resorts, в результате чего в открытый доступ попали почти 9 миллионов адресов электронной почты. По заголовку, под утечку попала персональная информация 8,9 миллиона гостей курортов.",
+      "category": "утечки",
+      "importance": 3,
+      "cves": [],
+      "published": "2026-12-31T15:49:47+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "summary": "ZeroTier раскрыла информацию о взломе, при котором неавторизованный доступ к её системам получен через предполагаемую уязвимость нулевого дня в платформе Legacy Central. Инцидент произошёл с 18 по 22 декабря 2026 года, затронуты внутренняя сеть, базы данных и ограниченные данные биллинга, возможно также репозитории с кодом. Компания призывает пользователей пересоздать свои сети.",
+      "category": "утечки",
+      "importance": 4,
+      "cves": [],
+      "published": "2026-12-31T15:17:26+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "description": "HaloPSA до версии 2.250.115 и бета-сборки до 2.264.9 содержат уязвимость обхода аутентификации в конечной точке /api/Tickets: при установке флагов импорта _isimport и _importtype в значение slack анонимный запрос воспринимается как доверенный импорт. Неаутентифицированные злоумышленники могут отправлять вложенные extra_actions, включая записи активов с пользовательскими полями, значение sqllookup которых выполняет произвольный SQL от имени учетной записи базы данных HaloPSA, что позволяет создать приложение API с правами администратора, сбросить пароли администраторов и удалить тикеты.",
+      "severity": "critical",
+      "cvss_score": 9.3,
+      "exploited": true,
+      "ransomware": false,
+      "kev_date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "remediation": "Установить обновление или применить меры из бюллетеня вендора. Срок устранения по требованию CISA: 2027-01-03.",
+      "advisory_urls": [
+        "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+        "https://www.usehalo.com/checking-for-a-halo2shell-exploit",
+        "https://www.huntress.com/blog/halo2shell-halopsa"
+      ]
+    }
+  ]
+}
