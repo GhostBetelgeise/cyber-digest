@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T12:16:45+00:00",
+  "warnings": [],
+  "items": [
+    {
+      "source": "The Hacker News",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "summary": "Исследователи iVerify и Report URI обнаружили первую известную цепочку эксплойтов под iOS 27, получившую кодовое имя d0wnp0ur и основанную на цепочке sl0pra1n. Её уже активно используют злоумышленники для заражения через браузер Safari, в том числе через взломанные сайты без действий пользователя. Эксплойт использует работающий эксплойт для CVE-2026-132519.",
+      "category": "уязвимости",
+      "importance": 5,
+      "cves": [
+        "CVE-2026-132519"
+      ],
+      "published": "2027-01-02T01:52:58+00:00"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve_id": "CVE-2026-132519",
+      "vendor": "",
+      "product": "",
+      "description": "Проблема с записью за пределами буфера устранена за счёт улучшенной проверки границ. Исправление выпущено в Safari 27.3, iOS 27.3, iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3 и visionOS 27.3. Обработка специально созданного веб-контента может привести к повреждению памяти.",
+      "severity": "high",
+      "cvss_score": 8.8,
+      "exploited": false,
+      "ransomware": false,
+      "kev_date_added": null,
+      "due_date": null,
+      "remediation": "Исправление описано в бюллетене вендора.",
+      "advisory_urls": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150143"
+      ]
+    }
+  ]
+}

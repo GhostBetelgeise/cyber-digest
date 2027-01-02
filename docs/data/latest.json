@@ -1,125 +1,15 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T13:41:34+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T12:16:45+00:00",
  "items": [
   {
-   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 5,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "source": "The Hacker News",
    "category": "уязвимости",
    "importance": 5,
    "tags": [
     "уязвимости"
-   ]
-  },
-  {
-   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-   "source": "BleepingComputer",
-   "category": "вредоносное ПО",
-   "importance": 4,
-   "tags": [
-    "вредоносное ПО"
-   ]
-  },
-  {
-   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-   "source": "BleepingComputer",
-   "category": "прочее",
-   "importance": 4,
-   "tags": [
-    "прочее"
-   ]
-  },
-  {
-   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 4,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-   "source": "The Hacker News",
-   "category": "прочее",
-   "importance": 3,
-   "tags": [
-    "прочее"
-   ]
-  },
-  {
-   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-   "source": "The Hacker News",
-   "category": "утечки",
-   "importance": 3,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-   "source": "The Hacker News",
-   "category": "прочее",
-   "importance": 3,
-   "tags": [
-    "прочее"
-   ]
-  },
-  {
-   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-   "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 3,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-   "source": "BleepingComputer",
-   "category": "утечки",
-   "importance": 3,
-   "tags": [
-    "утечки"
-   ]
-  },
-  {
-   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-   "source": "The Hacker News",
-   "category": "прочее",
-   "importance": 2,
-   "tags": [
-    "прочее"
    ]
   }
  ]

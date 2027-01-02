@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_success": "2027-01-01T15:23:58.810851+00:00",
+ "last_success": "2027-01-02T12:16:45.403731+00:00",
  "seen": {
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-10",
   "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-10",
@@ -394,6 +394,7 @@
   "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": "2027-01-01",
   "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": "2027-01-01",
   "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": "2027-01-01",
-  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": "2027-01-01"
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": "2027-01-01",
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": "2027-01-02"
  }
 }
